@@ -189,11 +189,12 @@ header{position:sticky;top:0;z-index:100;background:rgba(251,248,242,.92);backdr
 /* flow */
 .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
 .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;box-shadow:var(--shadow-sm)}
-.step .sn{counter-increment:step;font-size:11px;letter-spacing:.03em;font-weight:700;color:#fff;background:var(--green);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin-bottom:15px}
-.step .sn::before{content:"STEP " counter(step)}
+.step .sn{counter-increment:step;color:#fff;background:var(--green);width:46px;height:46px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;margin-bottom:15px;font-family:var(--sans)}
+.step .sn::before{content:"STEP";font-size:8px;font-weight:700;letter-spacing:.08em;opacity:.85}
+.step .sn::after{content:counter(step);font-family:var(--serif);font-size:18px;font-weight:800;margin-top:2px}
 .step h3{font-size:16px;color:var(--green-d);margin-bottom:8px}
 .step p{font-size:13.5px;color:var(--muted)}
-.step::after{content:"";position:absolute;right:-13px;top:46px;width:20px;height:20px;border-top:3px solid var(--sand-d);border-right:3px solid var(--sand-d);transform:rotate(45deg);z-index:2}
+.step::after{content:"";position:absolute;right:-13px;top:50px;width:20px;height:20px;border-top:3px solid var(--sand-d);border-right:3px solid var(--sand-d);transform:rotate(45deg);z-index:2}
 .flow .step:last-child::after{display:none}
 .flow-note{text-align:center;margin-top:28px;font-size:14px;color:var(--green-d);font-weight:700}
 .flow-note span{background:var(--accent-soft);padding:4px 12px;border-radius:8px;color:var(--accent-d)}
