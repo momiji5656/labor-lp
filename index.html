@@ -623,7 +623,6 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
         <dt>事業内容</dt><dd>空き家管理・建物管理代行／草刈り・不用品回収／修繕・リフォーム・建築工事（自社施工）／不動産（売買・賃貸）の仲介 ※RE/MAX ELIMと連携</dd>
         <dt>対応エリア</dt><dd>渋川市を中心とした群馬県内</dd>
         <dt>電話番号</dt><dd>0279-XX-XXXX　<span class="muted">（受付時間 9:00〜18:00）</span></dd>
-        <dt>メール</dt><dd>info@example.com</dd>
       </dl>
     </div>
   </div>
@@ -655,7 +654,7 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
       </div>
 
       <form class="form" id="contactForm" novalidate>
-        <div class="form-msg" id="formMsg">メールソフトが開きます。そのまま送信してください。</div>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
         <div class="row">
           <label for="f-name">お名前<span class="req">必須</span></label>
           <input type="text" id="f-name" name="name" placeholder="例）小串 太郎" required>
@@ -740,27 +739,24 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
   panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){panel.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded',false);});});}
 
   // ---- お問い合わせフォーム ----
-  // ★ TODO: 送信先を設定してください。
-  //   A（おすすめ・無料）: Formspree等のエンドポイントを CONTACT_ENDPOINT に設定
-  //   B（暫定）: CONTACT_EMAIL を会社メールに変えると、メールソフトが開く形で動作
+  // ★ メールアドレスは迷惑メール防止のため公開していません（お問い合わせはフォームのみ）。
+  //   フォーム送信を有効にするには、Formspree等のフォームサービスのエンドポイントを
+  //   CONTACT_ENDPOINT に設定してください。送信先メールはサービス側で設定するため、
+  //   このページのソースにメールアドレスは一切出ません。
+  //   例) https://formspree.io/ で無料登録 → 受信用メールを登録 → 発行されたURLを下に貼る
   var CONTACT_ENDPOINT=''; // 例: 'https://formspree.io/f/xxxxxxxx'
-  var CONTACT_EMAIL='info@example.com'; // ★ 会社のメールアドレスに変更
   var form=document.getElementById('contactForm'), msg=document.getElementById('formMsg');
   if(form){form.addEventListener('submit',function(e){
     e.preventDefault();
     if(!form.checkValidity()){form.reportValidity();return;}
-    var d=new FormData(form);
-    var topics=d.getAll('topic').join('、')||'（未選択）';
-    if(CONTACT_ENDPOINT){
-      fetch(CONTACT_ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}})
-        .then(function(r){if(r.ok){msg.textContent='お問い合わせありがとうございます。担当よりご連絡いたします。';msg.classList.add('show');form.reset();}else{throw 0;}})
-        .catch(function(){msg.textContent='送信に失敗しました。お手数ですがお電話でご連絡ください。';msg.classList.add('show');});
-      return;
+    if(!CONTACT_ENDPOINT){
+      msg.textContent='ただいまフォームを準備中です。お手数ですが、お電話またはLINEからご連絡ください。';
+      msg.classList.add('show'); return;
     }
-    var body='お名前: '+(d.get('name')||'')+'\n'+'ご連絡先: '+(d.get('contact')||'')+'\n'+
-      '物件所在地: '+(d.get('place')||'')+'\n'+'ご相談内容: '+topics+'\n\n'+(d.get('message')||'');
-    msg.classList.add('show');
-    window.location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('【お問い合わせ】LABOR')+'&body='+encodeURIComponent(body);
+    var d=new FormData(form);
+    fetch(CONTACT_ENDPOINT,{method:'POST',body:d,headers:{'Accept':'application/json'}})
+      .then(function(r){if(r.ok){msg.textContent='お問い合わせありがとうございます。担当よりご連絡いたします。';msg.classList.add('show');form.reset();}else{throw 0;}})
+      .catch(function(){msg.textContent='送信に失敗しました。お手数ですが、お電話またはLINEからご連絡ください。';msg.classList.add('show');});
   });}
 })();
 </script>
