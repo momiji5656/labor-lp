@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>空き家管理・草刈り・リフォーム・不用品回収｜株式会社LABOL（ラボール）｜群馬・渋川</title>
-<meta name="description" content="群馬・渋川を拠点に、空き家の管理代行から草刈り・庭木の手入れ、リフォーム・改修、不用品回収・残置物撤去までワンストップで対応。自社で空き家を再生・賃貸運用してきた地元の会社が、遠方のオーナー様の実家・空き家をまるごとお預かりします。現地調査・お見積り無料。">
+<title>空き家管理・修繕リフォーム・不動産仲介｜株式会社LABOR（ラボール）｜群馬・渋川</title>
+<meta name="description" content="群馬・渋川を拠点に、①空き家管理（見廻り・報告・簡易清掃・草刈り）②修繕・リフォーム（建設業の自社施工）③不動産仲介（RE/MAX ELIMと連携）をワンストップで。管理から売却・賃貸まで、住まいと不動産の困りごとを地元のLABORがまとめてお引き受けします。現地調査・お見積り無料。">
 <meta name="theme-color" content="#2E5D4B">
-<meta property="og:title" content="その空き家、地元のLABOLがまるごとお預かりします｜群馬・渋川">
-<meta property="og:description" content="空き家管理・草刈り・リフォーム・不用品回収をワンストップで。自社で空き家を再生してきた会社だから、管理から工事まで追加の手配なし。現地調査・お見積り無料。">
+<meta property="og:title" content="住まいと不動産のワンストップ｜株式会社LABOR（ラボール）｜群馬・渋川">
+<meta property="og:description" content="空き家管理・修繕リフォーム・不動産仲介（RE/MAX ELIM連携）を一社で。管理から売却・賃貸まで地元のLABORにまとめて。現地調査・見積り無料。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,21 +20,18 @@
   --green:#2E5D4B; --green-d:#214636; --green-l:#4F8C72; --green-soft:#E5EEE7;
   --sand:#EAE1D0; --sand-d:#D8CBB3;
   --accent:#DC7A33; --accent-d:#C0631F; --accent-soft:#FBEAD8;
+  --blue:#3C6E8F; --blue-soft:#E3EDF3;            /* 不動産仲介 用 */
   --line:rgba(31,46,40,.12); --line-2:rgba(31,46,40,.07);
   --shadow:0 14px 40px -22px rgba(31,46,40,.45);
   --shadow-sm:0 6px 18px -12px rgba(31,46,40,.4);
-  --radius:18px; --radius-sm:12px;
-  --maxw:1160px;
+  --radius:18px; --radius-sm:12px; --maxw:1160px;
   --serif:"Shippori Mincho","Noto Serif JP",serif;
   --sans:"Noto Sans JP",-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  font-family:var(--sans); color:var(--ink); background:var(--bg);
-  line-height:1.85; font-size:16px; letter-spacing:.02em;
-  font-feature-settings:"palt"; -webkit-font-smoothing:antialiased; overflow-x:hidden;
-}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.85;font-size:16px;letter-spacing:.02em;
+  font-feature-settings:"palt";-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.5;letter-spacing:.03em}
@@ -42,29 +39,26 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.5;letter-spac
 .skip{position:absolute;left:-999px;top:0;background:var(--green);color:#fff;padding:10px 16px;z-index:999}
 .skip:focus{left:8px;top:8px}
 
-/* ---------- buttons ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;
-  font-weight:700;font-family:var(--sans);padding:15px 28px;border-radius:999px;
-  border:2px solid transparent;cursor:pointer;transition:.22s ease;font-size:16px;line-height:1.3;text-align:center}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-weight:700;font-family:var(--sans);
+  padding:15px 28px;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:.22s ease;font-size:16px;line-height:1.3;text-align:center}
 .btn--primary{background:var(--accent);color:#fff;box-shadow:0 12px 26px -12px rgba(220,122,51,.8)}
 .btn--primary:hover{background:var(--accent-d);transform:translateY(-2px)}
-.btn--ghost{background:#fff;color:var(--green-d);border-color:var(--green);}
+.btn--ghost{background:#fff;color:var(--green-d);border-color:var(--green)}
 .btn--ghost:hover{background:var(--green-soft)}
 .btn--line{background:#06C755;color:#fff}
 .btn--line:hover{background:#05b34d;transform:translateY(-2px)}
 .btn--lg{padding:18px 40px;font-size:17px}
 .btn svg{width:20px;height:20px;flex:none}
 
-/* ---------- header ---------- */
-header{position:sticky;top:0;z-index:100;background:rgba(251,248,242,.92);
-  backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line-2)}
+/* header */
+header{position:sticky;top:0;z-index:100;background:rgba(251,248,242,.92);backdrop-filter:saturate(140%) blur(10px);border-bottom:1px solid var(--line-2)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
 .brand{display:flex;align-items:center;gap:11px;font-family:var(--serif)}
-.brand .mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(150deg,var(--green-l),var(--green-d));
-  display:grid;place-items:center;color:#fff;font-weight:800;font-size:20px;letter-spacing:.04em;box-shadow:var(--shadow-sm)}
+.brand .mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(150deg,var(--green-l),var(--green-d));display:grid;place-items:center;color:#fff;font-weight:800;font-size:20px;letter-spacing:.04em;box-shadow:var(--shadow-sm)}
 .brand b{font-size:23px;font-weight:800;letter-spacing:.12em;line-height:1}
 .brand span{display:block;font-size:11px;color:var(--muted);letter-spacing:.18em;font-family:var(--sans);font-weight:500;margin-top:3px}
-.nav-links{display:flex;align-items:center;gap:26px}
+.nav-links{display:flex;align-items:center;gap:24px}
 .nav-links a.lnk{font-size:14.5px;font-weight:500;color:var(--ink);position:relative;padding:4px 0}
 .nav-links a.lnk:hover{color:var(--green)}
 .nav-links a.lnk::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:.25s}
@@ -79,145 +73,132 @@ header{position:sticky;top:0;z-index:100;background:rgba(251,248,242,.92);
 .burger.open span:nth-child(2){opacity:0}
 .burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
-/* ---------- hero ---------- */
+/* hero */
 .hero{position:relative;overflow:hidden;background:
   radial-gradient(120% 90% at 80% -10%, #Eaf3ec 0%, rgba(234,243,236,0) 55%),
   linear-gradient(180deg,#FBF8F2 0%, #F2ECE0 100%)}
-.hero-scene{position:absolute;inset:auto 0 0 0;width:100%;height:auto;z-index:0;opacity:.9}
-.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
-  padding-top:74px;padding-bottom:120px;min-height:560px}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
-  color:var(--green-d);font-size:13px;font-weight:700;padding:7px 15px;border-radius:999px;box-shadow:var(--shadow-sm);letter-spacing:.04em}
+.hero .wrap{position:relative;z-index:2;padding-top:58px;padding-bottom:46px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);color:var(--green-d);font-size:13px;font-weight:700;padding:7px 15px;border-radius:999px;box-shadow:var(--shadow-sm);letter-spacing:.04em}
 .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
-.hero h1{font-size:clamp(30px,4.4vw,52px);margin:22px 0 18px;line-height:1.42}
+.hero h1{font-size:clamp(27px,4vw,46px);margin:20px auto 16px;line-height:1.45;max-width:20em}
 .hero h1 .hl{position:relative;white-space:nowrap}
-.hero h1 .hl::after{content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;height:.36em;background:var(--accent-soft);z-index:-1;border-radius:3px}
-.hero p.lead{font-size:clamp(15.5px,1.5vw,18px);color:var(--muted);max-width:30em;margin-bottom:30px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px}
-.hero-trust{display:flex;flex-wrap:wrap;gap:10px}
-.chip{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);
-  border-radius:10px;padding:9px 13px;font-size:13px;font-weight:700;color:var(--green-d);box-shadow:var(--shadow-sm)}
-.chip svg{width:17px;height:17px;color:var(--green-l)}
-.hero-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);position:relative}
-.hero-card h2{font-size:18px;color:var(--green-d);margin-bottom:6px}
-.hero-card .sub{font-size:13px;color:var(--muted);margin-bottom:18px}
-.hero-menu{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.hero-menu .mi{display:flex;align-items:center;gap:10px;background:var(--surface-2);border-radius:12px;padding:12px 13px;font-weight:700;font-size:14px}
-.hero-menu .mi svg{width:26px;height:26px;color:var(--green);flex:none}
-.hero-note{margin-top:16px;font-size:12.5px;color:var(--muted);text-align:center;background:var(--accent-soft);border-radius:10px;padding:9px}
-.hero-note b{color:var(--accent-d)}
+.hero h1 .hl::after{content:"";position:absolute;left:-2px;right:-2px;bottom:.08em;height:.34em;background:var(--accent-soft);z-index:-1;border-radius:3px}
+.hero p.lead{font-size:clamp(15px,1.5vw,17.5px);color:var(--muted);max-width:34em;margin:0 auto 14px}
+.hero .pickhint{font-size:13.5px;font-weight:700;color:var(--accent-d);margin-bottom:22px}
+.hero .pickhint::after{content:" ▼"}
 
-/* ---------- section base ---------- */
-section{position:relative}
-.sec{padding:86px 0}
-.sec-head{text-align:center;max-width:720px;margin:0 auto 52px}
+/* pillar buttons (3 jump cards = the sketch) */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:left;margin-top:6px}
+.pcard{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px 22px;box-shadow:var(--shadow-sm);transition:.25s;overflow:hidden}
+.pcard::before{content:"";position:absolute;left:0;top:0;width:100%;height:5px;background:var(--bar,var(--green))}
+.pcard:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--bar,var(--green))}
+.pcard .pnum{position:absolute;top:20px;right:22px;font-family:var(--serif);font-size:30px;font-weight:800;color:var(--sand-d);line-height:1}
+.pcard .pico{width:58px;height:58px;border-radius:15px;background:var(--barsoft,var(--green-soft));display:grid;place-items:center;margin-bottom:15px}
+.pcard .pico svg{width:32px;height:32px;color:var(--bar,var(--green))}
+.pcard h3{font-size:21px;color:var(--ink);margin-bottom:5px}
+.pcard .who{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--bar,var(--green));background:var(--barsoft,var(--green-soft));padding:3px 10px;border-radius:7px;margin-bottom:13px}
+.pcard ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+.pcard ul li{font-size:12.5px;background:var(--surface-2);border-radius:8px;padding:5px 10px;font-weight:500}
+.pcard .go{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-weight:800;font-size:14.5px;color:var(--bar,var(--green))}
+.pcard .go svg{width:18px;height:18px;transition:.2s}
+.pcard:hover .go svg{transform:translateY(3px)}
+.pcard.akiya{--bar:var(--green);--barsoft:var(--green-soft)}
+.pcard.reform{--bar:var(--accent);--barsoft:var(--accent-soft)}
+.pcard.fudosan{--bar:var(--blue);--barsoft:var(--blue-soft)}
+
+/* section base */
+.sec{padding:80px 0;position:relative}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 48px}
 .sec-tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.2em;color:var(--accent-d);margin-bottom:12px}
-.sec-head h2{font-size:clamp(25px,3.3vw,38px);line-height:1.45;margin-bottom:14px}
+.sec-head h2{font-size:clamp(24px,3.2vw,36px);line-height:1.45;margin-bottom:14px}
 .sec-head p{color:var(--muted);font-size:15.5px}
 .bg-soft{background:var(--surface-2)}
-.bg-green{background:linear-gradient(165deg,var(--green-d),var(--green));color:#fff}
-.bg-green .sec-head p,.bg-green .muted{color:rgba(255,255,255,.82)}
 
-/* ---------- pain check ---------- */
-.pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:880px;margin:0 auto}
-.pain{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow-sm)}
-.pain .ck{width:30px;height:30px;border-radius:9px;background:var(--accent-soft);color:var(--accent-d);display:grid;place-items:center;flex:none;font-weight:900}
-.pain p{font-size:15px;font-weight:500;line-height:1.7}
-.pain-foot{text-align:center;margin-top:34px;font-family:var(--serif);font-size:clamp(18px,2.4vw,24px);color:var(--green-d);font-weight:700}
-.pain-foot .ac{color:var(--accent-d)}
+/* pillar section intro */
+.pintro{display:flex;align-items:center;gap:22px;max-width:900px;margin:0 auto 40px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.pintro .badge{flex:none;width:84px;height:84px;border-radius:20px;display:grid;place-items:center;color:#fff;font-family:var(--serif);font-weight:800;font-size:30px;box-shadow:var(--shadow-sm)}
+.pintro .meta .ent{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;padding:4px 11px;border-radius:7px;margin-bottom:9px}
+.pintro h2{font-size:clamp(24px,3.2vw,34px);line-height:1.4;margin-bottom:8px}
+.pintro p{color:var(--muted);font-size:15px}
+.sec.akiya .badge{background:linear-gradient(150deg,var(--green-l),var(--green-d))}
+.sec.akiya .ent{color:var(--green-d);background:var(--green-soft)}
+.sec.reform .badge{background:linear-gradient(150deg,#E9A063,var(--accent-d))}
+.sec.reform .ent{color:var(--accent-d);background:var(--accent-soft)}
+.sec.fudosan .badge{background:linear-gradient(150deg,#5E93B3,#2F5871)}
+.sec.fudosan .ent{color:var(--blue);background:var(--blue-soft)}
 
-/* ---------- risk ---------- */
-.risk-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.risk{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:26px 22px}
-.risk .ico{width:54px;height:54px;border-radius:14px;background:rgba(255,255,255,.12);display:grid;place-items:center;margin-bottom:16px}
-.risk .ico svg{width:28px;height:28px;color:#FBD9B8}
-.risk h3{font-size:18px;color:#fff;margin-bottom:9px}
-.risk p{font-size:13.5px;color:rgba(255,255,255,.8);line-height:1.7}
-.risk .big{font-family:var(--serif);font-size:28px;color:#FBD9B8;font-weight:800;display:block;margin-bottom:4px}
-.risk-note{margin-top:26px;font-size:12px;color:rgba(255,255,255,.6);text-align:center}
+/* service mini grid (inside pillars) */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px;box-shadow:var(--shadow-sm);transition:.25s}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.svc .ico{width:54px;height:54px;border-radius:14px;background:var(--green-soft);display:grid;place-items:center;margin-bottom:15px}
+.svc .ico svg{width:30px;height:30px;color:var(--green)}
+.reform .svc .ico{background:var(--accent-soft)} .reform .svc .ico svg{color:var(--accent-d)}
+.fudosan .svc .ico{background:var(--blue-soft)} .fudosan .svc .ico svg{color:var(--blue)}
+.svc h3{font-size:18px;color:var(--green-d);margin-bottom:9px}
+.reform .svc h3{color:var(--accent-d)} .fudosan .svc h3{color:var(--blue)}
+.svc p{font-size:13.5px;color:var(--muted)}
 
-/* ---------- services ---------- */
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;box-shadow:var(--shadow-sm);transition:.25s;position:relative;overflow:hidden}
-.svc::before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--green-l),var(--green))}
-.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-.svc .ico{width:62px;height:62px;border-radius:16px;background:var(--green-soft);display:grid;place-items:center;margin-bottom:18px}
-.svc .ico svg{width:34px;height:34px;color:var(--green)}
-.svc .num{position:absolute;top:22px;right:24px;font-family:var(--serif);font-size:34px;color:var(--sand-d);font-weight:800;line-height:1}
-.svc h3{font-size:20px;margin-bottom:10px;color:var(--green-d)}
-.svc p{font-size:14px;color:var(--muted);margin-bottom:14px}
-.svc ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px}
-.svc ul li{font-size:12.5px;background:var(--surface-2);border-radius:8px;padding:5px 10px;font-weight:500;color:var(--ink)}
-.onestop{margin-top:34px;background:linear-gradient(120deg,var(--green-d),var(--green-l));color:#fff;border-radius:var(--radius);
-  padding:34px 32px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;box-shadow:var(--shadow)}
-.onestop h3{font-size:clamp(20px,2.6vw,27px);color:#fff;line-height:1.55}
-.onestop h3 em{font-style:normal;color:#FBD9B8}
-.onestop p{font-size:14px;color:rgba(255,255,255,.85);margin-top:8px;max-width:38em}
+/* risk strip (inside akiya) */
+.riskstrip{margin-top:34px;background:linear-gradient(165deg,var(--green-d),var(--green));color:#fff;border-radius:var(--radius);padding:30px 32px}
+.riskstrip h3{color:#fff;font-size:19px;margin-bottom:16px;text-align:center}
+.riskstrip .rg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.riskstrip .ri{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:13px;padding:16px 14px;text-align:center}
+.riskstrip .ri b{display:block;font-family:var(--serif);font-size:22px;color:#FBD9B8;margin-bottom:4px}
+.riskstrip .ri span{font-size:12.5px;color:rgba(255,255,255,.82)}
+.riskstrip .rn{margin-top:14px;font-size:11.5px;color:rgba(255,255,255,.6);text-align:center}
 
-/* ---------- reasons ---------- */
-.reason{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.rcard{display:flex;gap:20px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
-.rcard .rn{font-family:var(--serif);font-size:40px;font-weight:800;color:var(--accent);line-height:1;flex:none;width:52px}
-.rcard h3{font-size:19px;color:var(--green-d);margin-bottom:9px;line-height:1.5}
-.rcard p{font-size:14px;color:var(--muted)}
-
-/* ---------- flow ---------- */
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
-.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 22px;position:relative;box-shadow:var(--shadow-sm)}
-.step .sn{counter-increment:step;font-family:var(--serif);font-size:14px;font-weight:700;color:#fff;background:var(--green);
-  width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin-bottom:16px}
-.step .sn::before{content:"STEP " counter(step)}
-.step .sn{font-size:11px;letter-spacing:.03em}
-.step h3{font-size:17px;color:var(--green-d);margin-bottom:8px}
-.step p{font-size:13.5px;color:var(--muted)}
-.step::after{content:"";position:absolute;right:-13px;top:48px;width:22px;height:22px;border-top:3px solid var(--sand-d);border-right:3px solid var(--sand-d);transform:rotate(45deg);z-index:2}
-.flow .step:last-child::after{display:none}
-.flow-note{text-align:center;margin-top:30px;font-size:14px;color:var(--green-d);font-weight:700}
-.flow-note span{background:var(--accent-soft);padding:4px 12px;border-radius:8px;color:var(--accent-d)}
-
-/* ---------- pricing ---------- */
-.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
-.plan{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:32px 26px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;position:relative}
-.plan.feat{border:2px solid var(--green);box-shadow:var(--shadow);transform:translateY(-6px)}
-.plan .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:5px 16px;border-radius:999px}
-.plan h3{font-size:19px;color:var(--green-d);margin-bottom:6px}
-.plan .freq{font-size:13px;color:var(--muted);margin-bottom:16px}
-.plan .price{font-family:var(--serif);margin-bottom:18px;line-height:1}
-.plan .price b{font-size:40px;color:var(--ink);font-weight:800}
-.plan .price small{font-size:14px;color:var(--muted);font-weight:500;font-family:var(--sans)}
-.plan ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:24px;flex:1}
-.plan ul li{display:flex;gap:10px;font-size:14px;align-items:flex-start}
-.plan ul li svg{width:19px;height:19px;color:var(--green-l);flex:none;margin-top:3px}
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch;margin-top:8px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 24px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;position:relative}
+.plan.feat{border:2px solid var(--green);box-shadow:var(--shadow)}
+.plan .badge2{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:5px 16px;border-radius:999px}
+.plan h4{font-size:18px;color:var(--green-d);margin-bottom:5px;font-family:var(--serif)}
+.plan .freq{font-size:12.5px;color:var(--muted);margin-bottom:14px}
+.plan .price{font-family:var(--serif);margin-bottom:16px;line-height:1}
+.plan .price b{font-size:38px;color:var(--ink);font-weight:800}
+.plan .price small{font-size:13px;color:var(--muted);font-weight:500;font-family:var(--sans)}
+.plan ul{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:22px;flex:1}
+.plan ul li{display:flex;gap:9px;font-size:13.5px;align-items:flex-start}
+.plan ul li svg{width:18px;height:18px;color:var(--green-l);flex:none;margin-top:3px}
 .plan .btn{width:100%}
-.spot{margin-top:26px;background:#fff;border:1px dashed var(--sand-d);border-radius:var(--radius);padding:26px 28px}
-.spot h3{font-size:17px;color:var(--green-d);margin-bottom:16px}
-.spot-list{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.spot-list .si{text-align:center;background:var(--surface-2);border-radius:12px;padding:16px 10px}
-.spot-list .si b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:3px}
-.spot-list .si span{font-size:12.5px;color:var(--muted)}
-.price-note{text-align:center;font-size:12.5px;color:var(--muted);margin-top:20px;line-height:1.7}
+.price-note{text-align:center;font-size:12.5px;color:var(--muted);margin-top:18px;line-height:1.7}
 
-/* ---------- scenarios ---------- */
-.scn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.scn{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;box-shadow:var(--shadow-sm);position:relative}
-.scn .q{font-family:var(--serif);font-size:42px;color:var(--sand-d);line-height:.7;font-weight:800}
-.scn h3{font-size:16px;color:var(--green-d);margin:10px 0 12px;line-height:1.7}
-.scn p{font-size:13.5px;color:var(--muted)}
-.scn .tag{display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:var(--accent-d);background:var(--accent-soft);padding:4px 11px;border-radius:8px}
-
-/* ---------- works / photos ---------- */
-.works{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+/* before/after photos */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
 .ph{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm)}
-.ph .frame{aspect-ratio:4/3;background:
-  repeating-linear-gradient(135deg,#EDE6D8 0 14px,#E6DDCB 14px 28px);
-  display:grid;place-items:center;color:var(--muted-2);position:relative}
-.ph .frame svg{width:46px;height:46px;opacity:.55}
-.ph .frame .ba{position:absolute;top:12px;left:12px;background:var(--green);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:7px}
-.ph .cap{padding:14px 16px}
+.ph .frame{aspect-ratio:4/3;background:repeating-linear-gradient(135deg,#EDE6D8 0 14px,#E6DDCB 14px 28px);display:grid;place-items:center;color:var(--muted-2);position:relative}
+.ph .frame svg{width:42px;height:42px;opacity:.55}
+.ph .frame .ba{position:absolute;top:12px;left:12px;background:var(--accent-d);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:7px}
+.ph .cap{padding:13px 15px}
 .ph .cap b{display:block;font-size:14px;color:var(--green-d)}
 .ph .cap span{font-size:12.5px;color:var(--muted)}
 
-/* ---------- area ---------- */
+/* fudosan partner box */
+.partner{margin-top:30px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:var(--radius);padding:26px 30px;max-width:900px;margin-left:auto;margin-right:auto}
+.partner h3{font-size:18px;color:var(--blue);margin-bottom:10px}
+.partner p{font-size:14px;color:var(--muted)}
+
+/* onestop band */
+.onestop{background:linear-gradient(120deg,var(--green-d),var(--green-l));color:#fff;border-radius:var(--radius);padding:34px 32px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;box-shadow:var(--shadow)}
+.onestop h3{font-size:clamp(19px,2.5vw,26px);color:#fff;line-height:1.55}
+.onestop h3 em{font-style:normal;color:#FBD9B8}
+.onestop p{font-size:14px;color:rgba(255,255,255,.85);margin-top:8px;max-width:40em}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 22px;position:relative;box-shadow:var(--shadow-sm)}
+.step .sn{counter-increment:step;font-size:11px;letter-spacing:.03em;font-weight:700;color:#fff;background:var(--green);width:38px;height:38px;border-radius:50%;display:grid;place-items:center;margin-bottom:15px}
+.step .sn::before{content:"STEP " counter(step)}
+.step h3{font-size:16px;color:var(--green-d);margin-bottom:8px}
+.step p{font-size:13.5px;color:var(--muted)}
+.step::after{content:"";position:absolute;right:-13px;top:46px;width:20px;height:20px;border-top:3px solid var(--sand-d);border-right:3px solid var(--sand-d);transform:rotate(45deg);z-index:2}
+.flow .step:last-child::after{display:none}
+.flow-note{text-align:center;margin-top:28px;font-size:14px;color:var(--green-d);font-weight:700}
+.flow-note span{background:var(--accent-soft);padding:4px 12px;border-radius:8px;color:var(--accent-d)}
+
+/* area */
 .area-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .area-list{display:flex;flex-wrap:wrap;gap:10px}
 .area-list .a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 16px;font-weight:700;font-size:14px;color:var(--green-d);box-shadow:var(--shadow-sm)}
@@ -226,17 +207,17 @@ section{position:relative}
 .area-card h3{color:var(--green-d);font-size:18px;margin-bottom:10px}
 .area-card p{font-size:14px;color:var(--muted)}
 
-/* ---------- faq ---------- */
+/* faq */
 .faq{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
 .qa{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm)}
-.qa summary{list-style:none;cursor:pointer;padding:21px 24px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:15.5px;color:var(--green-d)}
+.qa summary{list-style:none;cursor:pointer;padding:20px 24px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:15.5px;color:var(--green-d)}
 .qa summary::-webkit-details-marker{display:none}
 .qa summary .qi{width:28px;height:28px;border-radius:8px;background:var(--green-soft);color:var(--green);display:grid;place-items:center;font-family:var(--serif);font-weight:800;flex:none}
 .qa summary .arr{margin-left:auto;transition:.25s;color:var(--muted)}
 .qa[open] summary .arr{transform:rotate(180deg)}
 .qa .ans{padding:0 24px 22px 66px;font-size:14px;color:var(--muted);line-height:1.85}
 
-/* ---------- company ---------- */
+/* company */
 .co{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
 .co dl{display:grid;grid-template-columns:200px 1fr}
 .co dt,.co dd{padding:18px 26px;border-bottom:1px solid var(--line-2);font-size:14.5px}
@@ -244,9 +225,9 @@ section{position:relative}
 .co dd{color:var(--ink)}
 .co dl > :nth-last-child(1),.co dl > :nth-last-child(2){border-bottom:none}
 
-/* ---------- contact ---------- */
+/* contact */
 .contact{background:linear-gradient(165deg,var(--green-d),var(--green))}
-.contact .sec-head h2,.contact .sec-head p{color:#fff}
+.contact .sec-head h2{color:#fff}
 .contact .sec-head p{color:rgba(255,255,255,.82)}
 .ct-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:34px;align-items:start}
 .ct-side .ct-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:26px;margin-bottom:16px}
@@ -271,59 +252,50 @@ section{position:relative}
 .form-msg{display:none;background:var(--green-soft);border:1px solid var(--green-l);color:var(--green-d);border-radius:11px;padding:14px;font-size:14px;font-weight:700;text-align:center;margin-bottom:16px}
 .form-msg.show{display:block}
 
-/* ---------- footer ---------- */
+/* footer */
 footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
 .foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
 .foot .brand b{color:#fff}.foot .brand span{color:rgba(255,255,255,.55)}
-.foot-links{display:flex;gap:30px;flex-wrap:wrap}
+.foot-links{display:flex;gap:28px;flex-wrap:wrap}
 .foot-links a{font-size:13.5px;color:rgba(255,255,255,.7)}
 .foot-links a:hover{color:#fff}
 .foot-base{margin-top:34px;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;font-size:12.5px;color:rgba(255,255,255,.5);display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
-/* ---------- mobile sticky CTA ---------- */
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;
-  background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);
-  padding:9px 12px;gap:9px;box-shadow:0 -8px 24px -16px rgba(0,0,0,.5)}
+/* mobile sticky CTA */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:9px 12px;gap:9px;box-shadow:0 -8px 24px -16px rgba(0,0,0,.5)}
 .mbar a{flex:1;padding:13px 8px;font-size:14px}
 .mbar a.tel{background:var(--green);color:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:700}
 .mbar a.tel svg{width:18px;height:18px}
 
-/* ---------- helpers / build-note ---------- */
-.todo{display:none}
 .muted{color:var(--muted)}
 
-/* ---------- responsive ---------- */
+/* responsive */
 @media(max-width:980px){
-  .hero .wrap{grid-template-columns:1fr;padding-bottom:90px;gap:34px}
-  .hero-card{max-width:520px}
-  .risk-grid{grid-template-columns:repeat(2,1fr)}
-  .svc-grid,.scn-grid,.works{grid-template-columns:repeat(2,1fr)}
-  .flow{grid-template-columns:repeat(2,1fr)}
-  .step::after{display:none}
-  .price-grid{grid-template-columns:1fr;max-width:460px;margin:0 auto}
-  .plan.feat{transform:none}
-  .spot-list{grid-template-columns:repeat(2,1fr)}
-  .reason{grid-template-columns:1fr}
+  .pillars,.svc-grid,.works{grid-template-columns:1fr;gap:16px}
+  .pcard{flex-direction:row;align-items:flex-start;gap:16px;flex-wrap:wrap}
+  .pcard .pico{margin-bottom:0}
+  .pcard .body{flex:1;min-width:60%}
+  .riskstrip .rg{grid-template-columns:repeat(2,1fr)}
+  .price-grid{grid-template-columns:1fr;max-width:460px;margin:8px auto 0}
+  .flow{grid-template-columns:repeat(2,1fr)}.step::after{display:none}
   .area-wrap{grid-template-columns:1fr;gap:26px}
   .ct-grid{grid-template-columns:1fr}
+  .pintro{flex-direction:column;text-align:center;align-items:center}
 }
 @media(max-width:680px){
   .nav-links,.nav-tel{display:none}
   .burger{display:flex}
   .nav-cta .btn{display:none}
-  .mobile-panel{position:fixed;inset:74px 0 auto 0;background:#fff;border-bottom:1px solid var(--line);
-    padding:18px 24px;display:none;flex-direction:column;gap:4px;box-shadow:var(--shadow);z-index:99}
+  .mobile-panel{position:fixed;inset:74px 0 auto 0;background:#fff;border-bottom:1px solid var(--line);padding:18px 24px;display:none;flex-direction:column;gap:4px;box-shadow:var(--shadow);z-index:99}
   .mobile-panel.open{display:flex}
   .mobile-panel a{padding:13px 6px;border-bottom:1px solid var(--line-2);font-weight:600}
   .mobile-panel .btn{margin-top:12px}
-  .pain-grid{grid-template-columns:1fr}
-  .svc-grid,.scn-grid,.works,.spot-list{grid-template-columns:1fr}
+  .pcard{flex-direction:column}
+  .riskstrip .rg{grid-template-columns:1fr 1fr}
   .co dl{grid-template-columns:1fr}
-  .co dt{border-bottom:none;padding-bottom:0;background:#fff}
-  .co dd{padding-top:6px}
-  .sec{padding:62px 0}
+  .co dt{border-bottom:none;padding-bottom:0;background:#fff}.co dd{padding-top:6px}
+  .sec{padding:58px 0}
   .mbar{display:flex}
-  body{padding-bottom:0}
 }
 @media(min-width:681px){.mobile-panel{display:none}}
 </style>
@@ -334,35 +306,28 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
 <!-- ============ HEADER ============ -->
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="株式会社LABOL ホーム">
+    <a class="brand" href="#top" aria-label="株式会社LABOR ホーム">
       <span class="mark">L</span>
-      <span><b>LABOL</b><span>株式会社ラボール</span></span>
+      <span><b>LABOR</b><span>株式会社ラボール</span></span>
     </a>
     <nav class="nav-links" aria-label="メインメニュー">
-      <a class="lnk" href="#services">サービス</a>
-      <a class="lnk" href="#reasons">選ばれる理由</a>
-      <a class="lnk" href="#pricing">料金の目安</a>
+      <a class="lnk" href="#akiya">空き家管理</a>
+      <a class="lnk" href="#reform">修繕・リフォーム</a>
+      <a class="lnk" href="#fudosan">不動産仲介</a>
       <a class="lnk" href="#flow">ご利用の流れ</a>
-      <a class="lnk" href="#faq">よくある質問</a>
       <a class="lnk" href="#company">会社概要</a>
     </nav>
     <div class="nav-cta">
-      <div class="nav-tel">
-        <small>お電話でのご相談</small>
-        <b>0279-XX-XXXX</b>
-      </div>
+      <div class="nav-tel"><small>お電話でのご相談</small><b>0279-XX-XXXX</b></div>
       <a class="btn btn--primary" href="#contact">無料相談する</a>
-      <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
   <div class="mobile-panel" id="mpanel">
-    <a href="#services">サービス</a>
-    <a href="#reasons">選ばれる理由</a>
-    <a href="#pricing">料金の目安</a>
+    <a href="#akiya">空き家管理</a>
+    <a href="#reform">修繕・リフォーム</a>
+    <a href="#fudosan">不動産仲介</a>
     <a href="#flow">ご利用の流れ</a>
-    <a href="#faq">よくある質問</a>
     <a href="#company">会社概要</a>
     <a class="btn btn--primary" href="#contact">無料相談する</a>
   </div>
@@ -370,231 +335,227 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
 
 <main id="top">
 
-<!-- ============ HERO ============ -->
+<!-- ============ HERO + 3つのジャンプボタン ============ -->
 <section class="hero">
-  <svg class="hero-scene" viewBox="0 0 1440 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <path d="M0 200 Q240 150 480 185 T960 175 T1440 195 V280 H0 Z" fill="#cfe0d2"/>
-    <path d="M0 230 Q300 195 620 220 T1180 215 T1440 230 V280 H0 Z" fill="#b9d3bf"/>
-    <g fill="#9cbfa6">
-      <path d="M150 232 l38-30 38 30 v40 h-76 z"/><rect x="178" y="220" width="20" height="20" fill="#85ad90"/>
-      <path d="M1180 236 l42-32 42 32 v40 h-84 z"/><rect x="1212" y="222" width="22" height="22" fill="#85ad90"/>
-    </g>
-    <g stroke="#85ad90" stroke-width="3" fill="none" opacity=".7">
-      <path d="M70 272 q6-26 0-44"/><path d="M70 246 q14 4 20-6"/><path d="M70 250 q-14 4 -20-6"/>
-      <path d="M1350 272 q6-26 0-44"/><path d="M1350 246 q14 4 20-6"/>
-    </g>
-  </svg>
   <div class="wrap">
-    <div class="hero-copy">
-      <span class="eyebrow">群馬・渋川を拠点に活動する地元の会社です</span>
-      <h1>その空き家、<br><span class="hl">放っておくほど</span>負担とリスクが<br>大きくなります。</h1>
-      <p class="lead">遠くて見に行けない実家。伸びていく草木。払い続ける固定資産税。<br>
-        空き家の管理から草刈り・リフォーム・不用品の片付けまで、<b>地元のLABOLがまるごとお預かり</b>します。</p>
-      <div class="hero-cta">
-        <a class="btn btn--primary btn--lg" href="#contact">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H7l-3 3z" stroke-linejoin="round"/></svg>
-          無料で相談・見積もりする
-        </a>
-        <a class="btn btn--ghost btn--lg" href="#services">サービスを見る</a>
-      </div>
-      <div class="hero-trust">
-        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 6 6 .9-4.5 4.2 1 6.4L12 17l-5.5 2.5 1-6.4L3 8.9 9 8z" stroke-linejoin="round"/></svg>自社で空き家を再生・運用</span>
-        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>地元密着・すぐ駆けつけ</span>
-        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>管理〜工事までワンストップ</span>
-      </div>
+    <span class="eyebrow">群馬・渋川を拠点に活動する地元の会社です</span>
+    <h1>空き家のこと、住まいの修繕、不動産のことまで。<br><span class="hl">渋川のLABOR</span>にまとめてご相談ください。</h1>
+    <p class="lead">「管理」「直す」「売る・貸す」を、別々の会社に頼む必要はありません。<br>地元の私たちが、ひとつの窓口でまるごとお引き受けします。</p>
+    <p class="pickhint">ご相談内容を選んでください</p>
+
+    <div class="pillars">
+      <a class="pcard akiya" href="#akiya">
+        <span class="pnum">01</span>
+        <div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8" stroke-linejoin="round"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></div>
+        <div class="body">
+          <h3>空き家管理</h3>
+          <span class="who">株式会社ラボール</span>
+          <ul><li>見廻り</li><li>写真報告</li><li>簡易清掃</li><li>草刈り</li><li>不用品回収</li></ul>
+        </div>
+        <span class="go">この概要を見る<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="pcard reform" href="#reform">
+        <span class="pnum">02</span>
+        <div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11" stroke-linejoin="round"/><path d="M14 7l5 3M9 21v-6h6v6"/></svg></div>
+        <div class="body">
+          <h3>修繕・リフォーム</h3>
+          <span class="who">建設業の自社施工</span>
+          <ul><li>水まわり</li><li>内装</li><li>屋根・外壁</li><li>雨漏り補修</li></ul>
+        </div>
+        <span class="go">この概要を見る<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+
+      <a class="pcard fudosan" href="#fudosan">
+        <span class="pnum">03</span>
+        <div class="pico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V8h12v13" stroke-linejoin="round"/><path d="M10 13h4M9 4h6l1 4H8z"/></svg></div>
+        <div class="body">
+          <h3>不動産仲介</h3>
+          <span class="who">RE/MAX ELIMと連携</span>
+          <ul><li>売却</li><li>購入</li><li>賃貸</li><li>査定</li><li>空き家の出口相談</li></ul>
+        </div>
+        <span class="go">この概要を見る<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
     </div>
-    <aside class="hero-card" aria-label="対応メニュー">
-      <h2>こんなお困りごと、ぜんぶ対応できます</h2>
-      <p class="sub">空き家の「困った」を一社にまとめてご依頼いただけます。</p>
-      <div class="hero-menu">
-        <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8" stroke-linejoin="round"/><path d="M5 10v10h14V10"/><circle cx="12" cy="14" r="2"/></svg>空き家の管理代行</div>
-        <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20c3-9 7-12 7-12M9 20c4-7 9-9 11-9" stroke-linecap="round"/></svg>草刈り・庭木の手入れ</div>
-        <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11" stroke-linejoin="round"/><path d="M14 7l5 3" stroke-linecap="round"/></svg>リフォーム・改修</div>
-        <div class="mi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13" stroke-linejoin="round"/></svg>不用品回収・片付け</div>
-      </div>
-      <div class="hero-note">現地調査・お見積りは <b>無料</b>。まずはお気軽にご相談ください。</div>
-    </aside>
   </div>
 </section>
 
-<!-- ============ PAIN ============ -->
-<section class="sec" id="pain">
+<!-- ============ 01 空き家管理 ============ -->
+<section class="sec akiya" id="akiya">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">こんなお悩みありませんか</span>
-      <h2>使っていない家、<br class="sp">「そのうち何とかしよう」のままになっていませんか？</h2>
-      <p>ひとつでも当てはまったら、早めの対策で費用もリスクも抑えられます。</p>
+    <div class="pintro">
+      <div class="badge">01</div>
+      <div class="meta">
+        <span class="ent">株式会社ラボール</span>
+        <h2>空き家管理</h2>
+        <p>遠くて見に行けない実家・空き家を、地元の私たちが定期的に巡回し、写真付きでご報告。庭の草刈りや不用品の片付けまで対応します。</p>
+      </div>
     </div>
-    <div class="pain-grid">
-      <div class="pain"><span class="ck">✓</span><p>遠方に住んでいて、なかなか実家の様子を見に行けない</p></div>
-      <div class="pain"><span class="ck">✓</span><p>庭や敷地の草木が伸び放題で、ご近所に迷惑がかかっていないか心配</p></div>
-      <div class="pain"><span class="ck">✓</span><p>誰も住んでいないのに、固定資産税や保険料だけ払い続けている</p></div>
-      <div class="pain"><span class="ck">✓</span><p>仏壇・家具・荷物が残ったままで、手をつけられずにいる</p></div>
-      <div class="pain"><span class="ck">✓</span><p>売るか・貸すか・解体するか、判断ができず止まっている</p></div>
-      <div class="pain"><span class="ck">✓</span><p>雨漏りや傷みが進んでいないか、台風や大雪のたびに不安になる</p></div>
-    </div>
-    <p class="pain-foot">その「気がかり」、<span class="ac">地元のLABOL</span>にまとめてお任せください。</p>
-  </div>
-</section>
 
-<!-- ============ RISK ============ -->
-<section class="sec bg-green" id="risk">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag" style="color:#FBD9B8">放置するとどうなる？</span>
-      <h2>空き家を放置すると、こんなリスクがあります</h2>
-      <p>適切に管理されていない空き家は、行政から指導・勧告の対象になることがあります。</p>
-    </div>
-    <div class="risk-grid">
-      <div class="risk">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v4M5 8l-2 2 9 9 9-9-2-2" stroke-linejoin="round"/><path d="M7 13h10"/></svg></div>
-        <h3>税の負担が増える</h3>
-        <span class="big">最大6倍</span>
-        <p>「管理不全」「特定空家」として勧告を受けると、土地の固定資産税の住宅用地特例が外れ、税額が大きく上がる場合があります。</p>
-      </div>
-      <div class="risk">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-4 7 4v13" stroke-linejoin="round"/><path d="M9 21v-6h6v6"/></svg></div>
-        <h3>資産価値が下がる</h3>
-        <span class="big">傷み加速</span>
-        <p>換気されない家は湿気で一気に傷みます。放置が長いほど、いざ売る・貸すときの修繕費がかさみます。</p>
-      </div>
-      <div class="risk">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01" stroke-linecap="round"/></svg></div>
-        <h3>近隣トラブル</h3>
-        <span class="big">苦情・損害</span>
-        <p>雑草・害虫・倒木・瓦の落下などで、ご近所への迷惑や損害賠償につながることがあります。</p>
-      </div>
-      <div class="risk">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8 7 7 10 7 13a5 5 0 0010 0c0-3-1-6-5-11z" stroke-linejoin="round"/></svg></div>
-        <h3>防災・防犯リスク</h3>
-        <span class="big">放火・倒壊</span>
-        <p>不法侵入・放火・老朽化による倒壊など、人が住まない家は思わぬ事故の温床になりがちです。</p>
-      </div>
-    </div>
-    <p class="risk-note">※ 税額や行政の対応は、空家対策特別措置法および各自治体の運用・勧告の有無によって異なります。詳しくはお住まいの市町村・専門家にご確認のうえ、早めの管理で予防することをおすすめします。</p>
-  </div>
-</section>
-
-<!-- ============ SERVICES ============ -->
-<section class="sec bg-soft" id="services">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">SERVICES</span>
-      <h2>空き家の「困った」を、まるごと解決</h2>
-      <p>定期的な管理を入り口に、必要になったお手入れ・工事・片付けまで一社で対応します。</p>
-    </div>
     <div class="svc-grid">
       <article class="svc">
-        <span class="num">01</span>
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-8 9 8" stroke-linejoin="round"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg></div>
-        <h3>空き家管理代行</h3>
-        <p>定期的に巡回し、お家の状態を写真付きでご報告。遠方でもご自宅にいるような安心を。</p>
-        <ul>
-          <li>外観・室内の点検</li><li>通風・通水・通電</li><li>郵便物の確認</li>
-          <li>簡易清掃</li><li>写真付き報告</li><li>緊急時のご連絡</li>
-        </ul>
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg></div>
+        <h3>巡回・点検・報告</h3>
+        <p>外観・室内の点検、通風・通水、郵便物の確認。お家の状態を写真付きでご報告し、離れていても安心です。</p>
       </article>
       <article class="svc">
-        <span class="num">02</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20c2-8 6-11 6-11M9 20c4-7 10-9 11-9" stroke-linecap="round"/><path d="M3 20h18" stroke-linecap="round"/></svg></div>
         <h3>草刈り・庭木の手入れ</h3>
-        <p>伸び放題になりがちな庭・敷地を、すっきり安全に。ご近所への配慮もお任せください。</p>
-        <ul>
-          <li>草刈り・除草</li><li>庭木の剪定</li><li>伐採</li>
-          <li>生垣の手入れ</li><li>刈草の処分</li><li>害虫対策</li>
-        </ul>
+        <p>伸び放題になりがちな庭・敷地をすっきり安全に。剪定・伐採・刈草の処分まで承ります。</p>
       </article>
       <article class="svc">
-        <span class="num">03</span>
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V10l7-5 7 5v11" stroke-linejoin="round"/><path d="M14 7l5 3M9 21v-6h6v6"/></svg></div>
-        <h3>リフォーム・改修</h3>
-        <p>建設業の自社施工。住み継ぎ・賃貸化・売却前のリフォームまで、目的に合わせてご提案します。</p>
-        <ul>
-          <li>水まわり改修</li><li>内装・クロス</li><li>屋根・外壁</li>
-          <li>雨漏り補修</li><li>賃貸向け原状回復</li><li>バリアフリー</li>
-        </ul>
-      </article>
-      <article class="svc">
-        <span class="num">04</span>
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M9 7V5h6v2M6 7l1 13h10l1-13" stroke-linejoin="round"/><path d="M10 11v6M14 11v6"/></svg></div>
-        <h3>不用品回収・残置物撤去</h3>
-        <p>家具・家電・生活用品から遺品整理まで。家一軒まるごとの片付けにも対応します。</p>
-        <ul>
-          <li>家具・家電の処分</li><li>残置物の撤去</li><li>遺品整理</li>
-          <li>ゴミ屋敷の片付け</li><li>分別・搬出</li><li>買取のご相談</li>
-        </ul>
-      </article>
-      <article class="svc">
-        <span class="num">05</span>
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V8h12v13" stroke-linejoin="round"/><path d="M10 13h4M9 4h6l1 4H8z"/></svg></div>
-        <h3>売却・賃貸のご相談</h3>
-        <p>「いずれは手放したい・貸したい」も、地元の不動産ネットワークと連携してサポートします。</p>
-        <ul>
-          <li>活用方法の整理</li><li>賃貸化の準備</li><li>売却の相談</li>
-          <li>相場の確認</li><li>解体の取次</li><li>出口戦略の提案</li>
-        </ul>
-      </article>
-      <article class="svc" style="display:flex;flex-direction:column;justify-content:center;align-items:flex-start;background:linear-gradient(150deg,var(--green-soft),#fff)">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.5 8.5 0 11-4-7.2" stroke-linecap="round"/><path d="M21 5l-9 9-3-3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <h3 style="font-size:18px">どれを頼めばいいか<br>分からなくても大丈夫</h3>
-        <p>まずは現地を見せていただき、お家の状態に合わせて必要なことだけをご提案します。</p>
-        <a class="btn btn--primary" href="#contact" style="margin-top:6px">無料で相談する</a>
+        <h3>不用品回収・片付け</h3>
+        <p>家具・家電から残置物・遺品整理まで。家一軒まるごとの片付け、分別・搬出・処分も一括対応します。</p>
       </article>
     </div>
 
+    <div class="riskstrip">
+      <h3>空き家は、放置するほど負担とリスクが増えていきます</h3>
+      <div class="rg">
+        <div class="ri"><b>最大6倍</b><span>勧告を受けると固定資産税の特例が外れる場合が</span></div>
+        <div class="ri"><b>傷み加速</b><span>換気されない家は湿気で一気に劣化</span></div>
+        <div class="ri"><b>近隣トラブル</b><span>雑草・害虫・倒木・落下物の苦情</span></div>
+        <div class="ri"><b>防災・防犯</b><span>不法侵入・放火・老朽倒壊のリスク</span></div>
+      </div>
+      <p class="rn">※ 税額・行政の対応は空家対策特別措置法および各自治体の運用・勧告の有無により異なります。早めの管理で予防できます。</p>
+    </div>
+
+    <h3 style="text-align:center;font-size:20px;color:var(--green-d);margin:48px 0 8px">管理プランの目安</h3>
+    <div class="price-grid">
+      <div class="plan">
+        <h4>ライトプラン</h4>
+        <p class="freq">外まわり中心 / 月1回</p>
+        <p class="price"><b>5,500</b><small>円〜/月（税込）</small></p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>外観の点検</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>郵便物の確認</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>写真付き報告</li>
+        </ul>
+        <a class="btn btn--ghost" href="#contact">相談する</a>
+      </div>
+      <div class="plan feat">
+        <span class="badge2">いちばん人気</span>
+        <h4>スタンダードプラン</h4>
+        <p class="freq">室内外をしっかり / 月1回</p>
+        <p class="price"><b>9,900</b><small>円〜/月（税込）</small></p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>ライトの内容すべて</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>室内の換気・通水</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>室内点検・簡易清掃</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>詳細な写真付き報告</li>
+        </ul>
+        <a class="btn btn--primary" href="#contact">相談する</a>
+      </div>
+      <div class="plan">
+        <h4>みまもりプラン</h4>
+        <p class="freq">回数・内容をカスタム</p>
+        <p class="price"><b>応相談</b><small>／お家に合わせて</small></p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>巡回回数を増やす</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>草刈り・清掃をセット</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>賃貸化・売却を見据えた管理</li>
+        </ul>
+        <a class="btn btn--ghost" href="#contact">相談する</a>
+      </div>
+    </div>
+    <p class="price-note">※ 表示は目安です。建物の大きさ・状態・立地により変動します。正式な金額は無料の現地調査のうえお見積りします。</p>
+  </div>
+</section>
+
+<!-- ============ 02 修繕・リフォーム ============ -->
+<section class="sec reform bg-soft" id="reform">
+  <div class="wrap">
+    <div class="pintro">
+      <div class="badge">02</div>
+      <div class="meta">
+        <span class="ent">建設業の自社施工</span>
+        <h2>修繕・リフォーム</h2>
+        <p>建設業の自社施工です。住み継ぎ・賃貸化・売却前のリフォームから、雨漏りなどの困った修繕まで、目的とご予算に合わせてご提案します。</p>
+      </div>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h4l2-3 2 6 2-9 2 6h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>水まわり・内装</h3>
+        <p>キッチン・浴室・トイレ・洗面の改修、クロス・床の張り替えなど、暮らしの中心をきれいに。</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-8 9 8" stroke-linejoin="round"/><path d="M6 10v9h12v-9"/></svg></div>
+        <h3>屋根・外壁・雨漏り</h3>
+        <p>屋根・外壁の補修や塗装、雨漏りの調査と修理。建物を長持ちさせる外まわりの工事に対応します。</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V8l7-4 7 4v13" stroke-linejoin="round"/><path d="M9 21v-7h6v7"/></svg></div>
+        <h3>賃貸化・原状回復</h3>
+        <p>空き家を「貸せる・売れる」状態に。原状回復からバリアフリー、設備更新まで一括でお任せいただけます。</p>
+      </article>
+    </div>
+
+    <h3 style="text-align:center;font-size:20px;color:var(--accent-d);margin:48px 0 8px">施工例（ビフォーアフター）</h3>
+    <div class="works">
+      <!-- 写真差し替え用：assets/ に画像を置き、.frame を <img src="assets/xxx.jpg" alt="..."> に置き換え -->
+      <figure class="ph"><div class="frame"><span class="ba">BEFORE → AFTER</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg></div><figcaption class="cap"><b>水まわりリフォーム</b><span>古い浴室・キッチンを一新</span></figcaption></figure>
+      <figure class="ph"><div class="frame"><span class="ba">BEFORE → AFTER</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg></div><figcaption class="cap"><b>内装・クロス張り替え</b><span>賃貸前の原状回復</span></figcaption></figure>
+      <figure class="ph"><div class="frame"><span class="ba">BEFORE → AFTER</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg></div><figcaption class="cap"><b>屋根・外壁の補修</b><span>雨漏り対策と外まわり</span></figcaption></figure>
+    </div>
+    <p class="price-note">※ 工事内容によりお見積りします。空き家管理中に見つかった傷みも、そのまま追加見積りで対応できます。</p>
+  </div>
+</section>
+
+<!-- ============ 03 不動産仲介 ============ -->
+<section class="sec fudosan" id="fudosan">
+  <div class="wrap">
+    <div class="pintro">
+      <div class="badge">03</div>
+      <div class="meta">
+        <span class="ent">RE/MAX ELIMと連携</span>
+        <h2>不動産仲介</h2>
+        <p>「いずれは売りたい・貸したい」も、RE/MAX ELIM（エリム株式会社）と連携してサポート。管理・リフォームで状態を整えてから、いちばん良い形での活用をご提案します。</p>
+      </div>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M6 21V8h12v13" stroke-linejoin="round"/><path d="M10 13h4"/></svg></div>
+        <h3>売却・購入</h3>
+        <p>空き家・実家の売却から、住み替え・投資用物件の購入まで。地域に強いネットワークでサポートします。</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h16M6 10V6h12v4M5 10v10h14V10" stroke-linejoin="round"/><path d="M10 20v-5h4v5"/></svg></div>
+        <h3>賃貸・運用</h3>
+        <p>整えた物件を賃貸として運用。入居者募集から、貸し出しに向けた準備まで一緒に進めます。</p>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5h16v14z" stroke-linejoin="round"/><path d="M8 15l3-4 2 3 3-5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>査定・出口の相談</h3>
+        <p>「売る・貸す・解体する・持ち続ける」のどれが良いか、相場の確認も含めて中立的に整理します。</p>
+      </article>
+    </div>
+
+    <div class="partner">
+      <h3>RE/MAX ELIM（エリム株式会社）との連携について</h3>
+      <p>不動産の売買・賃貸の仲介は、RE/MAX加盟店であるRE/MAX ELIM（エリム株式会社・前橋市）と連携して対応します。空き家の管理・修繕からそのまま売却・賃貸の相談まで、窓口をひとつにしてお手伝いできるのがLABORの強みです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ONESTOP（3つがつながる） ============ -->
+<section class="sec bg-soft">
+  <div class="wrap">
     <div class="onestop">
       <div>
-        <h3>窓口はひとつ。<em>管理から工事・片付けまで全部つながる。</em></h3>
-        <p>「管理で見つかった傷みをリフォーム」「片付けてから賃貸に」——別々の業者を探す手間も、間に入るマージンもありません。建設業の自社施工だから、見つかった課題をそのまま追加見積りで対応できます。</p>
+        <h3>管理 → 修繕 → 売却・賃貸まで、<em>窓口はひとつ。</em></h3>
+        <p>「管理で見つかった傷みをリフォーム」「片付けて整えてから貸す・売る」——別々の業者を探す手間も、間に入る余計な費用もありません。住まいと不動産の困りごとを、一気通貫でお引き受けします。</p>
       </div>
       <a class="btn btn--primary btn--lg" href="#contact">まとめて相談する</a>
     </div>
   </div>
 </section>
 
-<!-- ============ REASONS ============ -->
-<section class="sec" id="reasons">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">WHY LABOL</span>
-      <h2>LABOLが選ばれる4つの理由</h2>
-      <p>「管理会社」でも「工務店」でも「便利屋」でもない。空き家のことを丸ごと分かっている地元の会社です。</p>
-    </div>
-    <div class="reason">
-      <div class="rcard">
-        <div class="rn">01</div>
-        <div>
-          <h3>自分たちも空き家を再生・運用している</h3>
-          <p>私たち自身が空き家を買い取り、片付け・リフォームし、賃貸として再生してきました。だからオーナー様の不安も、家の傷み方も、費用のかけどころも、現場目線で分かります。</p>
-        </div>
-      </div>
-      <div class="rcard">
-        <div class="rn">02</div>
-        <div>
-          <h3>管理から工事までワンストップ・中間マージンなし</h3>
-          <p>建設業の自社施工です。管理で見つかった課題を、外注に丸投げせず自社で対応。窓口がひとつなので、複数業者とのやり取りや余計な中間費用がかかりません。</p>
-        </div>
-      </div>
-      <div class="rcard">
-        <div class="rn">03</div>
-        <div>
-          <h3>渋川拠点の地元密着。すぐ駆けつけられる</h3>
-          <p>渋川市を拠点に、群馬県内を中心に活動。「台風のあとが心配」「鍵を見てほしい」——遠方の管理会社では難しい、地元だからこそのフットワークで対応します。</p>
-        </div>
-      </div>
-      <div class="rcard">
-        <div class="rn">04</div>
-        <div>
-          <h3>写真付き報告で、離れていても安心</h3>
-          <p>巡回ごとにお家の状態を写真でご報告。何か気になる点があれば、その都度ご相談・お見積り。離れて暮らすご家族も、状況をひと目で把握できます。</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ FLOW ============ -->
-<section class="sec bg-soft" id="flow">
+<section class="sec" id="flow">
   <div class="wrap">
     <div class="sec-head">
       <span class="sec-tag">FLOW</span>
@@ -602,120 +563,12 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
       <p>ご相談・現地調査・お見積りは無料です。内容にご納得いただいてから着手します。</p>
     </div>
     <div class="flow">
-      <div class="step"><div class="sn"></div><h3>お問い合わせ</h3><p>フォーム・お電話・LINEからお気軽にご連絡ください。物件の所在地と気になっている点をお聞かせください。</p></div>
-      <div class="step"><div class="sn"></div><h3>現地調査・お見積り</h3><p>実際にお家を拝見し、状態を確認。必要な作業と費用を、写真とあわせて分かりやすくご提示します。<b>（無料）</b></p></div>
-      <div class="step"><div class="sn"></div><h3>ご契約・日程調整</h3><p>内容と金額にご納得いただいてからご契約。作業日や管理プランの開始時期を調整します。</p></div>
-      <div class="step"><div class="sn"></div><h3>作業・管理開始／報告</h3><p>管理・作業を実施し、写真付きで結果をご報告。気になる点があれば、その都度ご提案します。</p></div>
+      <div class="step"><div class="sn"></div><h3>お問い合わせ</h3><p>フォーム・お電話・LINEからご連絡ください。物件の所在地と、気になっている点をお聞かせください。</p></div>
+      <div class="step"><div class="sn"></div><h3>現地調査・お見積り</h3><p>お家を拝見し、必要な作業と費用を写真付きで分かりやすくご提示します。<b>（無料）</b></p></div>
+      <div class="step"><div class="sn"></div><h3>ご契約・日程調整</h3><p>内容と金額にご納得いただいてからご契約。作業日や管理開始時期を調整します。</p></div>
+      <div class="step"><div class="sn"></div><h3>対応・報告／次のご提案</h3><p>作業・管理を実施し写真付きでご報告。必要に応じて修繕や売却・賃貸もご提案します。</p></div>
     </div>
     <p class="flow-note"><span>無理な営業・契約の強要は一切いたしません。</span></p>
-  </div>
-</section>
-
-<!-- ============ PRICING ============ -->
-<section class="sec" id="pricing">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">PRICE</span>
-      <h2>料金の目安</h2>
-      <p>空き家管理は月額制。草刈り・リフォーム・不用品回収は、内容に応じた都度お見積りです。</p>
-    </div>
-    <div class="price-grid">
-      <div class="plan">
-        <h3>ライトプラン</h3>
-        <p class="freq">外まわり中心 / 月1回</p>
-        <p class="price"><b>5,500</b><small>円〜/月（税込）</small></p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>外観の点検</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>郵便物の確認</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>敷地まわりの簡易チェック</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>写真付き報告</li>
-        </ul>
-        <a class="btn btn--ghost" href="#contact">このプランで相談</a>
-      </div>
-      <div class="plan feat">
-        <span class="badge">いちばん人気</span>
-        <h3>スタンダードプラン</h3>
-        <p class="freq">室内外をしっかり / 月1回</p>
-        <p class="price"><b>9,900</b><small>円〜/月（税込）</small></p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>ライトの内容すべて</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>室内の換気（通風）</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>通水・水まわり確認</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>室内の点検・簡易清掃</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>詳細な写真付き報告</li>
-        </ul>
-        <a class="btn btn--primary" href="#contact">このプランで相談</a>
-      </div>
-      <div class="plan">
-        <h3>みまもりプラン</h3>
-        <p class="freq">回数・内容をカスタム</p>
-        <p class="price"><b>応相談</b><small>／お家に合わせて</small></p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>巡回回数を増やす</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>草刈りや清掃をセット</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>賃貸化・売却を見据えた管理</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>ご要望に合わせて設計</li>
-        </ul>
-        <a class="btn btn--ghost" href="#contact">内容を相談する</a>
-      </div>
-    </div>
-
-    <div class="spot">
-      <h3>単発・スポットでのご依頼（都度お見積り）</h3>
-      <div class="spot-list">
-        <div class="si"><b>草刈り・剪定</b><span>面積・量に応じて</span></div>
-        <div class="si"><b>不用品回収</b><span>量・品目に応じて</span></div>
-        <div class="si"><b>リフォーム・補修</b><span>工事内容に応じて</span></div>
-        <div class="si"><b>残置物・遺品整理</b><span>間取り・量に応じて</span></div>
-      </div>
-    </div>
-    <p class="price-note">※ 表示は目安の金額です。建物の大きさ・状態・立地・作業内容によって変動します。<br>正式な金額は、無料の現地調査のうえお見積りいたします。まずはお気軽にご相談ください。</p>
-  </div>
-</section>
-
-<!-- ============ SCENARIOS ============ -->
-<section class="sec bg-soft" id="cases">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">CASE</span>
-      <h2>こんなご相談をいただいています</h2>
-      <p>「うちの場合は頼めるかな？」——よくいただくご相談の例です。</p>
-    </div>
-    <div class="scn-grid">
-      <article class="scn"><div class="q">&ldquo;</div>
-        <h3>県外に住んでいて、亡くなった親の家を管理しきれない</h3>
-        <p>月1回の巡回と写真報告からスタート。庭が荒れてきたら草刈り、傷みが出たら補修と、状況に合わせて段階的にご提案しました。</p>
-        <span class="tag">管理 ＋ 草刈り</span>
-      </article>
-      <article class="scn"><div class="q">&ldquo;</div>
-        <h3>荷物が残ったままの実家を、貸せる状態にしたい</h3>
-        <p>残置物の撤去から内装のリフォーム、賃貸に出すための原状回復までを一社で対応。別々の業者を探す手間がありませんでした。</p>
-        <span class="tag">不用品回収 ＋ リフォーム</span>
-      </article>
-      <article class="scn"><div class="q">&ldquo;</div>
-        <h3>近所から「草がはみ出している」と連絡が来てしまった</h3>
-        <p>急ぎで草刈りに伺い、その後は定期管理に切り替え。ご近所トラブルを未然に防ぐ体制を整えました。</p>
-        <span class="tag">緊急対応 ＋ 定期管理</span>
-      </article>
-    </div>
-    <p class="price-note" style="margin-top:24px">※ 上記はご相談内容のイメージです。お客様の事例は、ご了承をいただいたうえで今後掲載予定です。</p>
-  </div>
-</section>
-
-<!-- ============ WORKS (photo slots) ============ -->
-<section class="sec" id="works">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">WORKS</span>
-      <h2>対応事例（施工例）</h2>
-      <p>実際の作業の様子やビフォーアフターを掲載していきます。</p>
-    </div>
-    <div class="works">
-      <!-- 写真差し替え用スロット：assets/ に画像を置き、下記 .frame を <img src="assets/xxx.jpg" alt="..."> に置き換えてください -->
-      <figure class="ph"><div class="frame"><span class="ba">BEFORE → AFTER</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg></div><figcaption class="cap"><b>空き家の片付け＆クリーニング</b><span>残置物撤去から賃貸前の仕上げまで</span></figcaption></figure>
-      <figure class="ph"><div class="frame"><span class="ba">BEFORE → AFTER</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg></div><figcaption class="cap"><b>伸びきった庭の草刈り</b><span>敷地まわりをすっきり安全に</span></figcaption></figure>
-      <figure class="ph"><div class="frame"><span class="ba">BEFORE → AFTER</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M3 17l5-4 4 3 4-4 5 5"/></svg></div><figcaption class="cap"><b>水まわりリフォーム</b><span>賃貸・住み継ぎに向けた改修</span></figcaption></figure>
-    </div>
   </div>
 </section>
 
@@ -730,19 +583,14 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
     <div class="area-wrap">
       <div>
         <div class="area-list">
-          <span class="a main">渋川市</span>
-          <span class="a">前橋市</span>
-          <span class="a">高崎市</span>
-          <span class="a">榛東村</span>
-          <span class="a">吉岡町</span>
-          <span class="a">北群馬郡</span>
-          <span class="a">沼田市</span>
-          <span class="a">その他 群馬県内</span>
+          <span class="a main">渋川市</span><span class="a">前橋市</span><span class="a">高崎市</span>
+          <span class="a">榛東村</span><span class="a">吉岡町</span><span class="a">北群馬郡</span>
+          <span class="a">沼田市</span><span class="a">その他 群馬県内</span>
         </div>
       </div>
       <div class="area-card">
         <h3>エリア外・遠方のオーナー様へ</h3>
-        <p>「実家は群馬だけれど、自分は県外に住んでいる」——そんなご相談を多くいただきます。現地は私たちが伺い、状況は写真でご報告しますので、遠方にお住まいでも安心してお任せいただけます。上記以外の地域も、お気軽にお問い合わせください。</p>
+        <p>「実家は群馬だけれど、自分は県外に住んでいる」——そんなご相談を多くいただきます。現地は私たちが伺い、状況は写真でご報告しますので、遠方でも安心してお任せいただけます。上記以外の地域もお気軽にお問い合わせください。</p>
       </div>
     </div>
   </div>
@@ -751,17 +599,13 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
 <!-- ============ FAQ ============ -->
 <section class="sec" id="faq">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">FAQ</span>
-      <h2>よくあるご質問</h2>
-    </div>
+    <div class="sec-head"><span class="sec-tag">FAQ</span><h2>よくあるご質問</h2></div>
     <div class="faq">
-      <details class="qa"><summary><span class="qi">Q</span>遠方に住んでいても依頼できますか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">はい。県外にお住まいの方からのご依頼も多くいただいています。お申し込み・ご相談はお電話・フォーム・LINEで完結し、現地は私たちが伺います。状況は写真付きでご報告しますので、離れていても安心してお任せいただけます。</div></details>
-      <details class="qa"><summary><span class="qi">Q</span>現地調査や見積もりは有料ですか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">現地調査・お見積りは無料です。内容と金額にご納得いただいてから着手しますので、まずはお気軽にご相談ください。無理な営業や契約の強要は一切いたしません。</div></details>
-      <details class="qa"><summary><span class="qi">Q</span>管理だけ／草刈りだけ、単発でも頼めますか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">もちろん可能です。定期管理はもちろん、「今回だけ草刈りを」「残置物だけ片付けたい」といった単発のご依頼にも対応します。続けて管理をご希望の場合は、そのまま定期プランに切り替えることもできます。</div></details>
-      <details class="qa"><summary><span class="qi">Q</span>荷物が大量に残っていても大丈夫ですか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">家具・家電から細かな生活用品、仏壇・遺品整理まで対応します。家一軒まるごとの片付けも承ります。分別・搬出・処分まで一括で行いますので、立ち会いが難しい場合もご相談ください。</div></details>
-      <details class="qa"><summary><span class="qi">Q</span>管理しているうちに修理が必要になったら？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">私たちは建設業の自社施工です。巡回中に雨漏りや傷みが見つかった場合は、写真付きでご報告のうえお見積りをご提示します。そのまま補修・リフォームまで一社で対応できるので、別の業者を探す必要はありません。</div></details>
-      <details class="qa"><summary><span class="qi">Q</span>将来的に売却・賃貸も考えています。相談できますか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">はい。私たち自身が空き家を再生して賃貸運用してきた経験があります。「貸す・売る・解体する・持ち続ける」のどれが良いか、お家の状態やご事情に合わせて一緒に整理します。地元の不動産ネットワークとも連携してサポートします。</div></details>
+      <details class="qa"><summary><span class="qi">Q</span>管理・修繕・不動産、別々に頼まないとダメですか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">いいえ。LABORは管理・修繕・不動産の窓口をひとつにまとめています。「まず管理だけ」でも、「管理中に見つかった傷みをそのまま修繕」「整えてから売却・賃貸」も、ひとつの窓口で完結できます。</div></details>
+      <details class="qa"><summary><span class="qi">Q</span>遠方に住んでいても依頼できますか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">はい。県外の方からのご依頼も多くいただいています。ご相談はお電話・フォーム・LINEで完結し、現地は私たちが伺います。状況は写真でご報告しますので、離れていても安心です。</div></details>
+      <details class="qa"><summary><span class="qi">Q</span>現地調査や見積もりは有料ですか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">現地調査・お見積りは無料です。内容と金額にご納得いただいてから着手します。無理な営業や契約の強要は一切いたしません。</div></details>
+      <details class="qa"><summary><span class="qi">Q</span>不動産の売買・賃貸はどこが対応するのですか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">不動産の売買・賃貸の仲介は、RE/MAX加盟店であるRE/MAX ELIM（エリム株式会社）と連携して対応します。窓口はLABORのまま、管理・修繕から売却・賃貸まで一緒に進められます。</div></details>
+      <details class="qa"><summary><span class="qi">Q</span>荷物が大量に残っていても大丈夫ですか？<svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="ans">家具・家電から細かな生活用品、遺品整理まで対応します。家一軒まるごとの片付けも承ります。分別・搬出・処分まで一括で行いますので、立ち会いが難しい場合もご相談ください。</div></details>
     </div>
   </div>
 </section>
@@ -769,16 +613,13 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
 <!-- ============ COMPANY ============ -->
 <section class="sec bg-soft" id="company">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="sec-tag">COMPANY</span>
-      <h2>会社概要</h2>
-    </div>
+    <div class="sec-head"><span class="sec-tag">COMPANY</span><h2>会社概要</h2></div>
     <div class="co">
       <dl>
-        <dt>会社名</dt><dd>株式会社LABOL（ラボール）</dd>
+        <dt>会社名</dt><dd>株式会社LABOR（ラボール）</dd>
         <dt>代表者</dt><dd>代表取締役　小串 賢司</dd>
         <dt>所在地</dt><dd>〒377-0007　群馬県渋川市石原1647-4</dd>
-        <dt>事業内容</dt><dd>空き家管理・建物管理代行／草刈り・庭木の手入れ／リフォーム・建築工事／不用品回収・残置物撤去／不動産の活用・売買・賃貸のご相談</dd>
+        <dt>事業内容</dt><dd>空き家管理・建物管理代行／草刈り・不用品回収／修繕・リフォーム・建築工事（自社施工）／不動産（売買・賃貸）の仲介 ※RE/MAX ELIMと連携</dd>
         <dt>対応エリア</dt><dd>渋川市を中心とした群馬県内</dd>
         <dt>電話番号</dt><dd>0279-XX-XXXX　<span class="muted">（受付時間 9:00〜18:00）</span></dd>
         <dt>メール</dt><dd>info@example.com</dd>
@@ -830,10 +671,10 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
           <label>ご相談内容（複数選択可）</label>
           <div class="checks">
             <label><input type="checkbox" name="topic" value="空き家管理">空き家管理</label>
-            <label><input type="checkbox" name="topic" value="草刈り・庭木">草刈り・庭木</label>
-            <label><input type="checkbox" name="topic" value="リフォーム・改修">リフォーム・改修</label>
-            <label><input type="checkbox" name="topic" value="不用品回収・片付け">不用品回収・片付け</label>
-            <label><input type="checkbox" name="topic" value="売却・賃貸の相談">売却・賃貸の相談</label>
+            <label><input type="checkbox" name="topic" value="草刈り・不用品回収">草刈り・不用品回収</label>
+            <label><input type="checkbox" name="topic" value="修繕・リフォーム">修繕・リフォーム</label>
+            <label><input type="checkbox" name="topic" value="不動産の売却・賃貸">不動産の売却・賃貸</label>
+            <label><input type="checkbox" name="topic" value="査定・活用の相談">査定・活用の相談</label>
             <label><input type="checkbox" name="topic" value="まだ決まっていない">まだ決まっていない</label>
           </div>
         </div>
@@ -853,23 +694,19 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#top">
-        <span class="mark">L</span>
-        <span><b>LABOL</b><span>株式会社ラボール</span></span>
-      </a>
+      <a class="brand" href="#top"><span class="mark">L</span><span><b>LABOR</b><span>株式会社ラボール</span></span></a>
       <nav class="foot-links" aria-label="フッターメニュー">
-        <a href="#services">サービス</a>
-        <a href="#reasons">選ばれる理由</a>
-        <a href="#pricing">料金の目安</a>
+        <a href="#akiya">空き家管理</a>
+        <a href="#reform">修繕・リフォーム</a>
+        <a href="#fudosan">不動産仲介</a>
         <a href="#flow">ご利用の流れ</a>
-        <a href="#faq">よくある質問</a>
         <a href="#company">会社概要</a>
         <a href="#contact">お問い合わせ</a>
       </nav>
     </div>
     <div class="foot-base">
-      <span>群馬県渋川市石原1647-4 ／ 渋川市を中心に群馬県内対応</span>
-      <span>&copy; 株式会社LABOL（ラボール）</span>
+      <span>群馬県渋川市石原1647-4 ／ 渋川市を中心に群馬県内対応 ／ 不動産仲介はRE/MAX ELIMと連携</span>
+      <span>&copy; 株式会社LABOR（ラボール）</span>
     </div>
   </div>
 </footer>
@@ -880,35 +717,33 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
   <a class="btn btn--primary" href="#contact">無料相談</a>
 </div>
 
-<!-- ============ JSON-LD (構造化データ) ============ -->
+<!-- ============ JSON-LD ============ -->
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"HomeAndConstructionBusiness",
-  "name":"株式会社LABOL（ラボール）",
-  "description":"群馬・渋川を拠点に、空き家管理・草刈り・リフォーム・不用品回収をワンストップで提供する地元の会社。",
+  "name":"株式会社LABOR（ラボール）",
+  "description":"群馬・渋川を拠点に、空き家管理・修繕リフォーム・不動産仲介（RE/MAX ELIM連携）をワンストップで提供する地元の会社。",
   "address":{"@type":"PostalAddress","postalCode":"377-0007","addressRegion":"群馬県","addressLocality":"渋川市","streetAddress":"石原1647-4","addressCountry":"JP"},
   "areaServed":["渋川市","前橋市","高崎市","榛東村","吉岡町","北群馬郡","沼田市","群馬県"],
-  "knowsAbout":["空き家管理","空き家活用","草刈り","庭木剪定","リフォーム","建築工事","不用品回収","残置物撤去","遺品整理"]
+  "knowsAbout":["空き家管理","空き家活用","草刈り","不用品回収","残置物撤去","遺品整理","リフォーム","建築工事","修繕","雨漏り補修","不動産仲介","不動産売買","不動産賃貸"]
 }
 </script>
 
 <script>
 (function(){
-  // mobile nav
   var burger=document.getElementById('burger'), panel=document.getElementById('mpanel');
   if(burger){burger.addEventListener('click',function(){
-    var o=panel.classList.toggle('open'); burger.classList.toggle('open',o);
-    burger.setAttribute('aria-expanded',o);
+    var o=panel.classList.toggle('open'); burger.classList.toggle('open',o); burger.setAttribute('aria-expanded',o);
   });
   panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){panel.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded',false);});});}
 
   // ---- お問い合わせフォーム ----
-  // ★ TODO: 本番の送信先を設定してください。
-  //   方法A（おすすめ・無料）: Formspree などのフォームサービスのエンドポイントを CONTACT_ENDPOINT に設定
-  //   方法B（暫定）: 下記 CONTACT_EMAIL を会社のメールに変えると、メールソフトが開く形で動きます
+  // ★ TODO: 送信先を設定してください。
+  //   A（おすすめ・無料）: Formspree等のエンドポイントを CONTACT_ENDPOINT に設定
+  //   B（暫定）: CONTACT_EMAIL を会社メールに変えると、メールソフトが開く形で動作
   var CONTACT_ENDPOINT=''; // 例: 'https://formspree.io/f/xxxxxxxx'
-  var CONTACT_EMAIL='info@example.com'; // ★ 会社のメールアドレスに変更してください
+  var CONTACT_EMAIL='info@example.com'; // ★ 会社のメールアドレスに変更
   var form=document.getElementById('contactForm'), msg=document.getElementById('formMsg');
   if(form){form.addEventListener('submit',function(e){
     e.preventDefault();
@@ -921,15 +756,10 @@ footer{background:#19251F;color:rgba(255,255,255,.7);padding:54px 0 120px}
         .catch(function(){msg.textContent='送信に失敗しました。お手数ですがお電話でご連絡ください。';msg.classList.add('show');});
       return;
     }
-    // 暫定: mailto を組み立てて送る
-    var body=
-      'お名前: '+(d.get('name')||'')+'\n'+
-      'ご連絡先: '+(d.get('contact')||'')+'\n'+
-      '物件所在地: '+(d.get('place')||'')+'\n'+
-      'ご相談内容: '+topics+'\n\n'+
-      (d.get('message')||'');
+    var body='お名前: '+(d.get('name')||'')+'\n'+'ご連絡先: '+(d.get('contact')||'')+'\n'+
+      '物件所在地: '+(d.get('place')||'')+'\n'+'ご相談内容: '+topics+'\n\n'+(d.get('message')||'');
     msg.classList.add('show');
-    window.location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('【お問い合わせ】空き家のご相談')+'&body='+encodeURIComponent(body);
+    window.location.href='mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('【お問い合わせ】LABOR')+'&body='+encodeURIComponent(body);
   });}
 })();
 </script>
