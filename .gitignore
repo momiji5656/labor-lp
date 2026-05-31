@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# secrets / env
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+
+# local notes that may contain private info
+_private/
+*.local.md
