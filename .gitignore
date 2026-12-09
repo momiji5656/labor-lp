@@ -15,3 +15,13 @@ credentials*.json
 # local notes that may contain private info
 _private/
 *.local.md
+
+# Netlify local state
+.netlify/
+
+# local preview & SEO logs
+preview-juice/
+seo-evidence/
+seo-notifications/
+seo-monitor-state.json
+seo-baseline-20261017.json

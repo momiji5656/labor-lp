@@ -1,0 +1,2331 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>株式会社LABOR（ラボール）｜群馬県渋川市の不動産仲介 × 修繕・リフォーム</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-footer: #191816;
+      --bg-placeholder: #f0ecea;
+      --ink-main: #191919;
+      --ink-nav: #111111;
+      --ink-muted: #777777;
+      --ink-faq: #888888;
+      --ink-white: #ffffff;
+      --ink-footer: #f4f4f2;
+      --line-hair: #dddddd;
+      --line-nav: #eeeeee;
+      --line-border: #444444;
+      --line-check: #555555;
+      --line-footer: #333333;
+      --scrim-20: rgba(0, 0, 0, 0.20);
+      --tag-67: rgba(0, 0, 0, 0.67);
+      --tag-60: rgba(0, 0, 0, 0.60);
+      --tag-53: rgba(0, 0, 0, 0.53);
+      --accent-sand: #d4a373;
+      --accent-peach: #e9b87c;
+      --font-sans: "Roboto", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-page);
+      color: var(--ink-main);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 26px;
+      font-weight: 400;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .frame {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-left: 24px;
+      padding-right: 24px;
+    }
+
+    /* Header */
+    .site-header {
+      height: 70px;
+      background-color: var(--bg-page);
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      color: var(--ink-main);
+    }
+
+    .brand-mark__main {
+      font-size: 25px;
+      line-height: 25px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+
+    .brand-mark__sub {
+      font-size: 10px;
+      line-height: 12px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      margin-top: 2px;
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 22px;
+      background-color: var(--bg-page);
+      border: 1px solid var(--line-nav);
+      border-radius: 30px;
+      padding: 12px 14px;
+    }
+
+    .nav-pill__link {
+      position: relative;
+      font-size: 13px;
+      line-height: 18px;
+      font-weight: 400;
+      color: var(--ink-nav);
+      white-space: nowrap;
+    }
+
+    .nav-pill__link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 100%;
+      height: 1px;
+      background-color: var(--ink-nav);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 180ms ease;
+    }
+
+    .nav-pill__link:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-pill__link--active {
+      background-color: var(--line-nav);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    .nav-pill__link--active::after {
+      display: none;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 30px;
+      border: 1px solid var(--line-nav);
+      background-color: var(--bg-page);
+      color: var(--ink-nav);
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .mobile-drawer {
+      display: none;
+      background-color: var(--bg-page);
+      border-top: 1px solid var(--line-nav);
+      border-bottom: 1px solid var(--line-hair);
+      padding: 16px 24px 24px;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer__list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .mobile-drawer__link {
+      font-size: 15px;
+      line-height: 22px;
+      color: var(--ink-nav);
+      padding: 4px 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 15px 24px;
+      border-radius: 30px;
+      font-size: 14px;
+      line-height: 18px;
+      font-weight: 400;
+      border: 1px solid transparent;
+      transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+      white-space: nowrap;
+    }
+
+    .btn--black {
+      background-color: var(--ink-main);
+      color: var(--ink-white);
+      border-color: var(--ink-main);
+    }
+
+    .btn--white {
+      background-color: var(--ink-white);
+      color: var(--ink-main);
+      border-color: var(--ink-white);
+    }
+
+    .btn--outline-light {
+      background-color: transparent;
+      color: var(--ink-white);
+      border-color: var(--line-border);
+    }
+
+    .btn--outline-dark {
+      background-color: transparent;
+      color: var(--ink-main);
+      border-color: var(--line-border);
+    }
+
+    .btn--outline-light:hover,
+    .btn--outline-dark:hover {
+      background-color: var(--bg-placeholder);
+      color: var(--ink-main);
+    }
+
+    .btn__arrow {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      transition: transform 160ms ease;
+    }
+
+    .btn--black:hover .btn__arrow,
+    .btn--white:hover .btn__arrow {
+      transform: translate(3px, -3px);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 690px;
+      background-color: var(--bg-placeholder);
+      overflow: hidden;
+    }
+
+    .hero__media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.04);
+      animation: heroSettle 1200ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes heroSettle {
+      from { transform: scale(1.04); }
+      to { transform: scale(1); }
+    }
+
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      background-color: var(--scrim-20);
+      pointer-events: none;
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 2;
+      padding-top: 150px;
+      color: var(--ink-white);
+    }
+
+    .hero__title {
+      margin: 0;
+      font-size: 68px;
+      line-height: 71px;
+      font-weight: 500;
+      letter-spacing: -2px;
+      color: var(--ink-white);
+    }
+
+    .hero__line-wrap {
+      display: block;
+      overflow: hidden;
+    }
+
+    .hero__line {
+      display: block;
+      transform: translateY(30px);
+      opacity: 0;
+      animation: lineRise 700ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .hero__line--1 {
+      animation-delay: 200ms;
+    }
+
+    .hero__line--2 {
+      animation-delay: 300ms;
+    }
+
+    @keyframes lineRise {
+      from {
+        transform: translateY(30px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .hero__sub {
+      margin: 26px 0 0;
+      max-width: 650px;
+      font-size: 15px;
+      line-height: 24px;
+      font-weight: 400;
+      color: var(--ink-white);
+      opacity: 0;
+      animation: fadeInOnly 400ms ease 500ms forwards;
+    }
+
+    .hero__actions {
+      margin-top: 30px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      opacity: 0;
+      animation: fadeInOnly 400ms ease 500ms forwards;
+    }
+
+    .hero__reassurance {
+      margin-top: 65px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      font-size: 15px;
+      line-height: 24px;
+      font-weight: 400;
+      color: var(--ink-white);
+      opacity: 0;
+      animation: fadeInOnly 400ms ease 500ms forwards;
+    }
+
+    @keyframes fadeInOnly {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    /* Intro */
+    .intro {
+      padding-top: 108px;
+      padding-bottom: 108px;
+      background-color: var(--bg-page);
+    }
+
+    .intro__heading {
+      margin: 0;
+      max-width: 980px;
+      font-size: 44px;
+      line-height: 48px;
+      font-weight: 500;
+      letter-spacing: -1.5px;
+      color: var(--ink-main);
+    }
+
+    .intro__body {
+      margin: 34px 0 0;
+      max-width: 850px;
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--ink-muted);
+    }
+
+    .intro__cta {
+      margin-top: 32px;
+    }
+
+    .checklist {
+      margin: 42px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+    }
+
+    .checklist--vertical {
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .checklist__item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink-main);
+    }
+
+    .checklist__box {
+      width: 16px;
+      height: 16px;
+      margin-top: 3px;
+      border: 1px solid var(--line-check);
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    /* Main Services */
+    .services-section {
+      padding-bottom: 64px;
+      background-color: var(--bg-page);
+    }
+
+    .hairline {
+      height: 1px;
+      background-color: var(--line-hair);
+      width: 100%;
+    }
+
+    .services-grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: 410px 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .collage {
+      position: relative;
+      width: 410px;
+      height: 548px;
+      background-color: var(--bg-placeholder);
+    }
+
+    .collage__main-wrap {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      border-radius: 3px;
+    }
+
+    .collage__main {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      clip-path: inset(100% 0 0 0);
+      transition: clip-path 800ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .collage.is-visible .collage__main {
+      clip-path: inset(0 0 0 0);
+    }
+
+    .collage__sub {
+      position: absolute;
+      right: 16px;
+      top: 272px;
+      width: 208px;
+      height: 272px;
+      object-fit: cover;
+      border-radius: 3px;
+      background-color: var(--bg-placeholder);
+      transform: translateX(24px);
+      opacity: 0;
+      transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1) 200ms, opacity 600ms ease 200ms;
+    }
+
+    .collage.is-visible .collage__sub {
+      transform: translateX(0);
+      opacity: 1;
+    }
+
+    .collage__tag {
+      position: absolute;
+      left: 12px;
+      top: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--scrim-20);
+      border-radius: 2px;
+      padding: 10px 12px;
+      color: var(--ink-white);
+      font-size: 15px;
+      line-height: 24px;
+      font-weight: 500;
+      z-index: 2;
+    }
+
+    .collage__square {
+      width: 14px;
+      height: 14px;
+      background-color: var(--accent-sand);
+      flex-shrink: 0;
+    }
+
+    .services-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .service-card__num {
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink-main);
+      margin-bottom: 8px;
+    }
+
+    .service-card__title {
+      margin: 0;
+      font-size: 34px;
+      line-height: 39px;
+      font-weight: 500;
+      letter-spacing: -1.5px;
+      color: var(--ink-main);
+    }
+
+    .service-card__tags {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 2px;
+      font-size: 14px;
+      line-height: 14px;
+      font-weight: 400;
+      color: var(--ink-white);
+    }
+
+    .tag--67 { background-color: var(--tag-67); }
+    .tag--60 { background-color: var(--tag-60); }
+    .tag--53 { background-color: var(--tag-53); }
+
+    .service-card__desc {
+      margin: 12px 0 0;
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--ink-muted);
+    }
+
+    .service-card__cta {
+      margin-top: 24px;
+    }
+
+    /* Full-bleed Parallax Banners */
+    .banner {
+      position: relative;
+      width: 100%;
+      min-height: 690px;
+      background-color: var(--bg-placeholder);
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .banner__media {
+      position: absolute;
+      left: 0;
+      top: -12%;
+      width: 100%;
+      height: 124%;
+      object-fit: cover;
+      will-change: transform;
+    }
+
+    .banner__scrim {
+      position: absolute;
+      inset: 0;
+      background-color: var(--scrim-20);
+      pointer-events: none;
+    }
+
+    .banner__inner {
+      position: relative;
+      z-index: 2;
+      padding-bottom: 48px;
+      color: var(--ink-white);
+    }
+
+    .banner__tag {
+      margin-bottom: 10px;
+    }
+
+    .banner__title {
+      margin: 0;
+      font-size: 32px;
+      line-height: 37px;
+      font-weight: 500;
+      letter-spacing: -1px;
+      color: var(--ink-white);
+    }
+
+    .banner__cta {
+      margin-top: 28px;
+    }
+
+    /* Works */
+    .works {
+      padding-top: 64px;
+      padding-bottom: 64px;
+      background-color: var(--bg-page);
+    }
+
+    .section-heading {
+      margin: 0;
+      font-size: 44px;
+      line-height: 49px;
+      font-weight: 500;
+      letter-spacing: -2px;
+      color: var(--ink-main);
+    }
+
+    .works__lead {
+      margin: 30px 0 0;
+      max-width: 820px;
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--ink-muted);
+    }
+
+    .works__grid {
+      margin-top: 48px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .work-item__frame {
+      width: 100%;
+      height: 440px;
+      border-radius: 3px;
+      overflow: hidden;
+      background-color: var(--bg-placeholder);
+    }
+
+    .work-item__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      clip-path: inset(0 0 100% 0);
+      transition: clip-path 700ms cubic-bezier(0.16, 1, 0.3, 1), transform 240ms ease;
+    }
+
+    .works__grid.is-visible .work-item:nth-child(1) .work-item__img {
+      clip-path: inset(0 0 0 0);
+      transition-delay: 0ms, 0ms;
+    }
+
+    .works__grid.is-visible .work-item:nth-child(2) .work-item__img {
+      clip-path: inset(0 0 0 0);
+      transition-delay: 120ms, 0ms;
+    }
+
+    .works__grid.is-visible .work-item:nth-child(3) .work-item__img {
+      clip-path: inset(0 0 0 0);
+      transition-delay: 240ms, 0ms;
+    }
+
+    .work-item__frame:hover .work-item__img {
+      transform: scale(1.03);
+    }
+
+    .work-item__caption {
+      margin: 12px 0 0;
+      font-size: 15px;
+      line-height: 24px;
+      font-weight: 500;
+      color: var(--ink-main);
+    }
+
+    .works__footer {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink-main);
+    }
+
+    .works__square {
+      width: 14px;
+      height: 14px;
+      background-color: var(--accent-peach);
+    }
+
+    /* DIY & Social */
+    .diy-section {
+      padding-top: 64px;
+      padding-bottom: 64px;
+      background-color: var(--bg-page);
+    }
+
+    .diy-grid {
+      display: grid;
+      grid-template-columns: 570px 360px;
+      gap: 80px;
+      justify-content: space-between;
+      align-items: start;
+    }
+
+    .diy__subhead {
+      margin: 32px 0 0;
+      font-size: 22px;
+      line-height: 28px;
+      font-weight: 500;
+      letter-spacing: -0.7px;
+      color: var(--ink-main);
+    }
+
+    .diy__body {
+      margin: 14px 0 0;
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--ink-muted);
+    }
+
+    .diy__cta {
+      margin-top: 28px;
+    }
+
+    .social-card {
+      margin-top: 26px;
+      border: 1px solid var(--line-hair);
+      border-radius: 8px;
+      padding: 28px 24px;
+      background-color: var(--bg-page);
+    }
+
+    .social-card__head {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .ig-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(90deg, #8340c7 0%, #dc2ecc 50%, #ff7631 100%);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ink-white);
+      flex-shrink: 0;
+    }
+
+    .social-card__title {
+      margin: 0;
+      font-size: 22px;
+      line-height: 28px;
+      font-weight: 500;
+      letter-spacing: -0.7px;
+      color: var(--ink-main);
+    }
+
+    .social-card__desc {
+      margin: 20px 0 0;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink-muted);
+    }
+
+    .social-card__actions {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .social-card__actions .btn {
+      width: 100%;
+    }
+
+    /* Contact Form */
+    .contact-section {
+      padding-top: 96px;
+      padding-bottom: 110px;
+      background-color: var(--bg-page);
+    }
+
+    .contact__heading {
+      margin: 0;
+      font-size: 36px;
+      line-height: 41px;
+      font-weight: 500;
+      letter-spacing: -1px;
+      color: var(--ink-main);
+    }
+
+    .contact__grid {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: 1fr 360px 280px;
+      gap: 64px;
+      align-items: start;
+    }
+
+    .contact__lead {
+      margin: 0;
+      max-width: 440px;
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--ink-muted);
+    }
+
+    .contact__submit {
+      margin-top: 28px;
+    }
+
+    .field-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .field-input,
+    .field-textarea {
+      width: 100%;
+      border: 1px solid var(--line-border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--ink-main);
+      background-color: var(--bg-page);
+      outline: none;
+      transition: border-color 140ms ease;
+    }
+
+    .field-input::placeholder,
+    .field-textarea::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .field-input:focus,
+    .field-textarea:focus {
+      border-color: var(--ink-main);
+    }
+
+    .field-textarea {
+      height: 134px;
+      resize: vertical;
+    }
+
+    .field-check {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--ink-main);
+      cursor: pointer;
+    }
+
+    .field-check input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--ink-main);
+      margin: 0;
+    }
+
+    .field-select {
+      width: 100%;
+      border: none;
+      border-bottom: 1px solid var(--line-nav);
+      padding: 12px 0;
+      font-family: inherit;
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--ink-main);
+      background-color: transparent;
+      outline: none;
+    }
+
+    .contact__note {
+      margin: 48px 0 0;
+      text-align: center;
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--ink-muted);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--bg-footer);
+      border-top: 1px solid var(--line-footer);
+      padding-top: 64px;
+      padding-bottom: 32px;
+      color: var(--ink-footer);
+    }
+
+    .footer__top {
+      display: grid;
+      grid-template-columns: 1fr 220px 180px;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .footer__address {
+      margin: 0;
+      font-size: 28px;
+      line-height: 36px;
+      font-weight: 400;
+      letter-spacing: -1px;
+      color: var(--ink-footer);
+    }
+
+    .footer__col-head {
+      margin: 0;
+      font-size: 24px;
+      line-height: 29px;
+      font-weight: 500;
+      letter-spacing: -1px;
+      color: var(--ink-footer);
+    }
+
+    .footer__links {
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .footer__link {
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink-footer);
+    }
+
+    .footer__link:hover {
+      text-decoration: underline;
+    }
+
+    .footer__wordmark-wrap {
+      margin-top: 48px;
+      overflow: hidden;
+    }
+
+    .footer__wordmark {
+      margin: 0;
+      font-size: clamp(72px, 17vw, 245px);
+      line-height: 0.95;
+      font-weight: 700;
+      letter-spacing: -10px;
+      color: var(--ink-footer);
+      transform: translateY(20%);
+      transition: transform 900ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .footer__wordmark-wrap.is-visible .footer__wordmark {
+      transform: translateY(0);
+    }
+
+    .footer__bottom {
+      margin-top: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+      line-height: 21px;
+      color: var(--ink-footer);
+    }
+
+    /* Responsive <= 1100px */
+    @media (max-width: 1100px) {
+      .services-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+
+      .collage {
+        width: 100%;
+        height: 480px;
+      }
+
+      .services-columns {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .diy-grid {
+        grid-template-columns: 1fr 360px;
+        gap: 40px;
+      }
+
+      .contact__grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 24px;
+      }
+    }
+
+    /* Responsive <= 760px */
+    @media (max-width: 760px) {
+      .site-header {
+        height: 76px;
+      }
+
+      .brand-mark__main {
+        font-size: 22px;
+        line-height: 22px;
+      }
+
+      .nav-pill {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .hero {
+        height: 620px;
+      }
+
+      .hero__inner {
+        padding-top: 110px;
+      }
+
+      .hero__title {
+        font-size: 42px;
+        line-height: 46px;
+        letter-spacing: -1px;
+      }
+
+      .hero__reassurance {
+        margin-top: 36px;
+        gap: 12px 20px;
+      }
+
+      .intro {
+        padding-top: 72px;
+        padding-bottom: 72px;
+      }
+
+      .intro__heading,
+      .section-heading {
+        font-size: 32px;
+        line-height: 37px;
+        letter-spacing: -1px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card__title {
+        font-size: 28px;
+        line-height: 33px;
+      }
+
+      .banner {
+        min-height: 520px;
+      }
+
+      .banner__title {
+        font-size: 26px;
+        line-height: 31px;
+      }
+
+      .works__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .work-item__frame {
+        height: 380px;
+      }
+
+      .diy-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .contact__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .footer__top {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer__address-col {
+        grid-column: 1 / -1;
+      }
+
+      .footer__wordmark {
+        font-size: 20vw;
+        letter-spacing: -4px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero__media,
+      .hero__line,
+      .hero__sub,
+      .hero__actions,
+      .hero__reassurance {
+        animation: none;
+        transform: none;
+        opacity: 1;
+      }
+
+      .collage__main,
+      .collage__sub,
+      .work-item__img,
+      .footer__wordmark {
+        clip-path: none;
+        transform: none;
+        opacity: 1;
+        transition: opacity 200ms ease;
+      }
+    }
+
+    /* Safety & Japanese font polish */
+    body {
+      font-family: "Roboto", "Noto Sans JP", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    [data-reveal],
+    [data-reveal] *,
+    .hero__line,
+    .collage__main,
+    .collage__sub,
+    .work-item__frame,
+    .footer__wordmark {
+      clip-path: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+    .works__footer { display: none; }
+    @media (max-width: 700px) {
+      .hero__title {
+        font-size: clamp(26px, 7.4vw, 34px);
+        line-height: 1.32;
+      }
+      .intro__heading {
+        font-size: clamp(22px, 6vw, 28px);
+        line-height: 1.45;
+      }
+      .banner__title {
+        font-size: clamp(24px, 6.8vw, 32px);
+        line-height: 1.35;
+      }
+    }
+    .tag { width: auto !important; height: auto !important; padding: 4px 10px !important; line-height: 1.4 !important; font-size: 12px !important; white-space: nowrap; }
+
+    /* Estimate & Guided Diagnosis UI */
+    .est-wrap {
+      padding-top: 72px;
+      padding-bottom: 16px;
+      background-color: var(--bg-page);
+    }
+    .est-sec {
+      position: relative;
+      background: linear-gradient(180deg, #fff9f2 0%, #f8ebdc 100%);
+      border: 1.5px solid #dfa974;
+      border-top: 5px solid #c45a16;
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 12px 32px rgba(196, 90, 22, 0.10);
+    }
+    .est-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #c45a16;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .est-lead {
+      font-size: 15.5px;
+      line-height: 1.8;
+      color: #444444;
+      max-width: 760px;
+      margin: 10px 0 0;
+    }
+    .est-step-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: #191919;
+      margin: 22px 0 8px;
+    }
+    .est-step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #c45a16;
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .est-plans { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 0 6px; }
+    .est-plan {
+      border: 1.5px solid #d5b494;
+      background: #ffffff;
+      color: #191919;
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.45;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+    }
+    .est-plan:hover { border-color: #c45a16; background: #fff5eb; }
+    .est-plan.on {
+      background: #c45a16;
+      color: #ffffff;
+      border-color: #c45a16;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(196, 90, 22, 0.28);
+    }
+    .est-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; margin: 10px 0; font-size: 14.5px; }
+    @media (max-width: 640px){
+      .est-wrap { padding-top: 48px; }
+      .est-sec { padding: 26px 20px; }
+      .est-plans, .est-opts { grid-template-columns: 1fr; }
+    }
+    .est-opts label {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      cursor: pointer;
+      background: #ffffff;
+      border: 1.5px solid #e2cbb4;
+      border-radius: 10px;
+      padding: 10px 14px;
+      transition: border-color 150ms ease, background-color 150ms ease;
+    }
+    .est-opts label:hover { border-color: #c45a16; background: #fffaf5; }
+    .est-opts label:has(input:checked) {
+      border-color: #c45a16;
+      background: #fff1e3;
+      font-weight: 500;
+    }
+    .est-opts input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: #c45a16;
+      flex-shrink: 0;
+    }
+    .est-memo {
+      width: 100%;
+      min-height: 82px;
+      border: 1.5px solid #d5b494;
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 14.5px;
+      font-family: inherit;
+      outline: none;
+    }
+    .est-place {
+      width: 100%;
+      border: 1.5px solid #d5b494;
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 11px 14px;
+      font-size: 14.5px;
+      margin-top: 10px;
+      outline: none;
+    }
+    .est-memo:focus, .est-place:focus {
+      border-color: #c45a16;
+      box-shadow: 0 0 0 3px rgba(196, 90, 22, 0.14);
+    }
+    .btn--accent {
+      background-color: #c45a16;
+      color: #ffffff;
+      border-color: #c45a16;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(196, 90, 22, 0.28);
+    }
+    .btn--accent:hover {
+      background-color: #a6490e;
+      border-color: #a6490e;
+    }
+    .est-result {
+      background: #ffffff;
+      border: 2px solid #c45a16;
+      border-radius: 12px;
+      padding: 22px;
+      margin-top: 22px;
+      display: none;
+      box-shadow: 0 8px 24px rgba(196, 90, 22, 0.12);
+    }
+    .est-rec {
+      background: linear-gradient(135deg, #fff5e9 0%, #ffe9d2 100%);
+      border: 1.5px solid #e5a972;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+    .est-rec__eyebrow {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #ffffff;
+      background: #c45a16;
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 8px;
+    }
+    .est-rec__plan {
+      margin: 0;
+      font-size: 21px;
+      line-height: 1.35;
+      font-weight: 700;
+      color: #191919;
+    }
+    .est-rec__reason {
+      margin: 8px 0 0;
+      font-size: 14px;
+      line-height: 1.75;
+      color: #3a2b1f;
+    }
+    .est-switch {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #e0b084;
+      font-size: 12.5px;
+      color: #6b4b32;
+    }
+    .est-switch-btn {
+      border: 1px solid #d5a67b;
+      background: #ffffff;
+      color: #3a2b1f;
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .est-switch-btn.on {
+      background: #191919;
+      color: #ffffff;
+      border-color: #191919;
+      font-weight: 700;
+    }
+    .est-result table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+    .est-result td { border-bottom: 1px solid #efe3d6; padding: 9px 4px; }
+    .est-result td.num { text-align: right; white-space: nowrap; font-weight: 500; }
+    .est-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffffff;
+      background: #c45a16;
+      border-radius: 999px;
+      padding: 2px 8px;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+    .est-total-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      background: #fff7ee;
+      border: 1px solid #f0cba4;
+      border-radius: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .est-total-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 13.5px;
+      color: #555555;
+      padding-top: 8px;
+      border-top: 1px dashed #e2ba90;
+    }
+    .est-total-sub strong { font-size: 15px; color: #191919; }
+    .est-total {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .est-total b { font-size: 24px; color: #c45a16; }
+    .est-note { font-size: 12.5px; color: var(--ink-muted); margin-top: 10px; line-height: 1.7; }
+    .est-form-done { font-size: 13px; color: #9c4208; font-weight: 700; margin-top: 10px; line-height: 1.6; }
+    .banner__cta--row { display: flex; flex-wrap: wrap; gap: 12px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#" class="brand-mark" aria-label="株式会社LABOR トップページ">
+      <span class="brand-mark__main">LABOR</span>
+      <span class="brand-mark__sub">株式会社ラボール</span>
+    </a>
+
+    <nav class="nav-pill" aria-label="メインナビゲーション">
+      <a href="#" class="nav-pill__link nav-pill__link--active">トップ</a>
+      <a href="#buy-renovate" class="nav-pill__link">中古購入・売却</a>
+      <a href="#repair" class="nav-pill__link">修繕・原状回復</a>
+      <a href="#works" class="nav-pill__link">施工例</a>
+      <a href="#diy" class="nav-pill__link">DIY会</a>
+      <a href="/akiya.html" class="nav-pill__link">空き家管理</a>
+      <a href="#contact" class="nav-pill__link">お問い合わせ</a>
+    </nav>
+
+    <button type="button" class="mobile-menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-drawer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <nav class="mobile-drawer__list" aria-label="モバイルナビゲーション">
+      <a href="#" class="mobile-drawer__link">トップ</a>
+      <a href="#buy-renovate" class="mobile-drawer__link">中古購入・売却</a>
+      <a href="#repair" class="mobile-drawer__link">修繕・原状回復</a>
+      <a href="#works" class="mobile-drawer__link">施工例</a>
+      <a href="#diy" class="mobile-drawer__link">DIY会</a>
+      <a href="/akiya.html" class="mobile-drawer__link">空き家管理</a>
+      <a href="#contact" class="mobile-drawer__link">お問い合わせ</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <img
+        src="assets/wood-ceiling-room-after.jpg"
+        alt="和室から板張り勾配天井・間接照明の洋室へ改修した室内写真"
+        class="hero__media"
+        data-img="0"
+      />
+      <div class="hero__scrim"></div>
+      <div class="frame hero__inner">
+        <h1 class="hero__title">
+          <span class="hero__line-wrap"><span class="hero__line hero__line--1">中古の家を探すところから、</span></span>
+          <span class="hero__line-wrap"><span class="hero__line hero__line--2">直して住む・貸すまで。</span></span>
+        </h1>
+        <p class="hero__sub">
+          群馬・渋川を拠点に、中古住宅の購入とリフォーム、<br />
+          賃貸物件の入居前修繕・原状回復を手がけています。
+        </p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--black">
+            <span>無料で相談する</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+          <a href="#main-services" class="btn btn--outline-light">
+            <span>事業内容を見る</span>
+          </a>
+        </div>
+        <div class="hero__reassurance">
+          <span>現地確認・お見積り無料</span>
+          <span>1か所の小修繕から対応</span>
+          <span>英語・スペイン語でのご相談可</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro frame">
+      <h2 class="intro__heading">
+        物件を見る段階から、<br />
+        直す費用と手間の目安を<br />
+        具体的にお伝えします。
+      </h2>
+      <p class="intro__body">
+        古い家を買うときにいちばん迷うのは、「結局いくらかければ住めるのか、貸せるのか」が見えにくいことです。株式会社ラボールは、解体から内装まで自分たちの手で空き家を直し、渋川市内で賃貸物件の運営も行っています。不動産仲介（RE/MAX ELIM所属エージェント）と修繕・原状回復（Manos）を同じ窓口で受けられるため、購入前の内見から改修工事まで一貫してご相談いただけます。
+      </p>
+      <div class="intro__cta">
+        <a href="#contact" class="btn btn--black">
+          <span>まずは相談してみる</span>
+          <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+      <ul class="checklist">
+        <li class="checklist__item">
+          <span class="checklist__box" aria-hidden="true"></span>
+          <span>古い家を買って直したい方</span>
+        </li>
+        <li class="checklist__item">
+          <span class="checklist__box" aria-hidden="true"></span>
+          <span>原状回復・修繕を頼みたい大家さん・管理会社さま</span>
+        </li>
+        <li class="checklist__item">
+          <span class="checklist__box" aria-hidden="true"></span>
+          <span>実家・空き家の売却や賃貸を迷っている方</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Main Services -->
+    <section id="main-services" class="services-section frame">
+      <div class="hairline"></div>
+      <div class="services-grid">
+        <div class="collage" data-reveal>
+          <div class="collage__tag">
+            <span class="collage__square" aria-hidden="true"></span>
+            <span>事業内容</span>
+          </div>
+          <div class="collage__main-wrap">
+            <img
+              src="assets/kabegami-after.jpg"
+              alt="壁紙張り替え・内装仕上げ中の室内写真"
+              class="collage__main"
+              data-img="1"
+            />
+          </div>
+        </div>
+
+        <div class="services-columns">
+          <article id="buy-renovate" class="service-card">
+            <div class="service-card__num">01</div>
+            <h3 class="service-card__title">中古住宅の購入・売却と<br />リフォーム</h3>
+            <div class="service-card__tags">
+              <span class="tag tag--67">不動産仲介</span>
+              <span class="tag tag--53">RE/MAX ELIM連携</span>
+            </div>
+            <p class="service-card__desc">
+              購入前の内見に同行し、建物の傷み具合や改修にかかる費用の目安をその場で確認します。購入後のリフォーム計画から施工まで一緒に進めるほか、空き家・実家の無料査定や売却・賃貸のご相談も承ります。
+            </p>
+            <ul class="checklist checklist--vertical">
+              <li class="checklist__item">
+                <span class="checklist__box" aria-hidden="true"></span>
+                <span>購入前の建物確認・改修プランのご相談</span>
+              </li>
+              <li class="checklist__item">
+                <span class="checklist__box" aria-hidden="true"></span>
+                <span>空き家・実家の無料査定、売却・賃貸のご相談</span>
+              </li>
+              <li class="checklist__item">
+                <span class="checklist__box" aria-hidden="true"></span>
+                <span>英語・スペイン語での物件探し・手続きサポート</span>
+              </li>
+            </ul>
+            <div class="service-card__cta">
+              <a href="/fudosan.html" class="btn btn--black">
+                <span>不動産仲介ページを見る</span>
+                <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article id="repair" class="service-card">
+            <div class="service-card__num">02</div>
+            <h3 class="service-card__title">入居前修繕・原状回復<br />（Manos）</h3>
+            <div class="service-card__tags">
+              <span class="tag tag--60">大家・管理会社さま向け</span>
+              <span class="tag tag--53">単発のご依頼可</span>
+            </div>
+            <p class="service-card__desc">
+              賃貸物件の退去後補修や入居前の修繕を、1部屋・1か所の小さな工事から承ります。私たち自身も賃貸物件を所有・運営しているため、次の入居につながる修繕箇所と費用のかけ方を現実的な目線でお見積りします。
+            </p>
+            <ul class="checklist checklist--vertical">
+              <li class="checklist__item">
+                <span class="checklist__box" aria-hidden="true"></span>
+                <span>クロス・床の張り替え、和室の洋室化</span>
+              </li>
+              <li class="checklist__item">
+                <span class="checklist__box" aria-hidden="true"></span>
+                <span>エアコン・トイレなどの設備交換、屋根塗装、草刈り</span>
+              </li>
+              <li class="checklist__item">
+                <span class="checklist__box" aria-hidden="true"></span>
+                <span>現地確認・お見積り無料、完了後は写真付きでご報告</span>
+              </li>
+            </ul>
+            <div class="service-card__cta">
+              <a href="/manos.html" class="btn btn--black">
+                <span>Manos（修繕）ページを見る</span>
+                <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Repair Banner -->
+    <section class="banner">
+      <img
+        src="assets/kaitai-skeleton.jpg"
+        alt="2階を骨組みまで解体したスケルトン解体写真"
+        class="banner__media"
+        data-parallax
+        data-img="3"
+      />
+      <div class="banner__scrim"></div>
+      <div class="frame banner__inner">
+        <h2 class="banner__title">
+          退去後の原状回復や小さな補修、<br />
+          1か所から承ります。
+        </h2>
+        <div class="banner__cta">
+          <a href="#contact" class="btn btn--white">
+            <span>修繕の見積りを相談する</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section id="works" class="works frame">
+      <h2 class="section-heading">実際の施工・改修例</h2>
+      <p class="works__lead">
+        渋川市内で自分たちの手で改修した物件の一部です。古い家のどこが傷みやすいか、どこに手を入れれば気持ちよく住めるかを日々の現場で確かめています。不要な工事はおすすめしません。
+      </p>
+      <div class="works__grid" data-reveal>
+        <article class="work-item">
+          <div class="work-item__frame">
+            <img
+              src="assets/kaitai-skeleton.jpg"
+              alt="2階を骨組みまで解体したスケルトン解体写真"
+              class="work-item__img"
+              data-img="4"
+            />
+          </div>
+          <h3 class="work-item__caption">2階のスケルトン解体（自社再生物件）</h3>
+        </article>
+        <article class="work-item">
+          <div class="work-item__frame">
+            <img
+              src="assets/floor-base-work.jpg"
+              alt="床下地の根太組み直しと合板貼りの施工中写真"
+              class="work-item__img"
+              data-img="5"
+            />
+          </div>
+          <h3 class="work-item__caption">床下地の組み直し・合板張り</h3>
+        </article>
+        <article class="work-item">
+          <div class="work-item__frame">
+            <img
+              src="assets/wood-ceiling-room-after.jpg"
+              alt="完成後の板張り勾配天井と間接照明の洋室"
+              class="work-item__img"
+              data-img="6"
+            />
+          </div>
+          <h3 class="work-item__caption">和室から洋室への改修（板張り天井・間接照明）</h3>
+        </article>
+      </div>
+      <div class="works__footer">
+        <span class="works__square" aria-hidden="true"></span>
+        <span>施工例</span>
+      </div>
+    </section>
+
+    <!-- DIY Banner -->
+    <section class="banner">
+      <img
+        src="assets/diy2-denki.jpg"
+        alt="改修中の家で電気配線を見学するDIY会の水彩イラスト"
+        class="banner__media"
+        data-parallax
+        data-img="7"
+      />
+      <div class="banner__scrim"></div>
+      <div class="frame banner__inner">
+        <div class="banner__tag">
+          <span class="tag tag--67">DIY会</span>
+        </div>
+        <h2 class="banner__title">改修中の家を、一緒に直す会。</h2>
+        <div class="banner__cta">
+          <a href="#diy" class="btn btn--white">
+            <span>DIY会について見る</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIY & Social -->
+    <section id="diy" class="diy-section frame">
+      <div class="diy-grid">
+        <div>
+          <h2 class="section-heading">
+            週末のDIY会と、<br />
+            日々の現場記録
+          </h2>
+          <h3 class="diy__subhead">参加費無料・見学だけでも歓迎です</h3>
+          <p class="diy__body">
+            渋川市で改修中の古い家を題材に、一緒に手を動かしながら家の直し方を体験する会を開いています。中古住宅の購入やDIYを考えている方はもちろん、初めての方や見学だけの参加も大丈夫です。
+          </p>
+          <div class="diy__cta">
+            <a href="/diy.html" class="btn btn--black">
+              <span>DIY会の詳細・参加申込み</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="social-card" aria-label="SNSアカウント案内">
+          <div class="social-card__head">
+            <span class="ig-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1"></circle>
+              </svg>
+            </span>
+            <h3 class="social-card__title">Instagram / Threads</h3>
+          </div>
+          <p class="social-card__desc">
+            代表・小串のアカウント（@maru_jpec）で、古い家の改修経過やビフォーアフター、次回DIY会の開催日程をお知らせしています。DMからのご相談もお気軽にどうぞ。
+          </p>
+          <div class="social-card__actions">
+            <a href="https://www.instagram.com/maru_jpec/" target="_blank" rel="noopener noreferrer" class="btn btn--outline-dark">
+              <span>Instagram をフォロー</span>
+            </a>
+            <a href="https://www.threads.com/@maru_jpec" target="_blank" rel="noopener noreferrer" class="btn btn--black">
+              <span>Threads をフォロー</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact Banner -->
+    <section class="banner">
+      <img
+        src="assets/yane-tosou.jpg"
+        alt="屋根塗装の施工写真"
+        class="banner__media"
+        data-parallax
+        data-img="8"
+      />
+      <div class="banner__scrim"></div>
+      <div class="frame banner__inner">
+        <h2 class="banner__title">
+          「この家、直していくらかかる？」から<br />
+          お気軽にご相談ください。
+        </h2>
+        <div class="banner__cta banner__cta--row">
+          <a href="#estimate" class="btn btn--accent">
+            <span>30秒で進め方・概算を診断する</span>
+            <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="7" y1="17" x2="17" y2="7"></line>
+              <polyline points="7 7 17 7 17 17"></polyline>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn--white">
+            <span>直接相談する</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estimate & Guided Diagnosis (Part of Contact Flow) -->
+    <section id="estimate" class="est-wrap frame">
+      <div class="est-sec">
+        <span class="est-badge">30秒診断・登録不要</span>
+        <h2 class="section-heading" style="font-size:28px;line-height:1.35;letter-spacing:-0.8px;">「この家、いくらかかる？」かんたん診断＆概算見積り</h2>
+        <p class="est-lead">草刈り・剪定・清掃などの単発作業から、修繕・売却・賃貸のご相談まで。気になっていることを選ぶだけで、おすすめの進め方と目安金額をご提案します。</p>
+
+        <p class="est-step-title"><span class="est-step-num">1</span>いま気になっている作業・ご相談は？（複数選択OK）</p>
+        <div class="est-opts" id="estOpts">
+          <label><input type="checkbox" value="kusa"> 庭の雑草が伸びている（草刈り・除草）</label>
+          <label><input type="checkbox" value="teikei"> 庭木が伸びて隣にはみ出している（庭木の剪定）</label>
+          <label><input type="checkbox" value="clean"> 室内のホコリ・クモの巣が気になる（簡易清掃）</label>
+          <label><input type="checkbox" value="hachi"> ハチの巣がある・できそうで心配（駆除・予防）</label>
+          <label><input type="checkbox" value="repair"> 壁紙・床・水回りなどの修繕や原状回復</label>
+          <label><input type="checkbox" value="buycheck"> 中古住宅の購入前に状態・修繕費を見てほしい</label>
+        </div>
+
+        <p class="est-step-title"><span class="est-step-num">2</span>今回の作業のあと、今後のご希望に近いものは？</p>
+        <div class="est-plans" id="estGoals">
+          <button type="button" class="est-plan on" data-goal="oneoff" aria-pressed="true">まずは今回の単発作業・修繕だけ相談したい</button>
+          <button type="button" class="est-plan" data-goal="sell" aria-pressed="false">ゆくゆくは売却や賃貸もあわせて相談したい</button>
+          <button type="button" class="est-plan" data-goal="follow" aria-pressed="false">作業後、荒れないように定期管理（月3,300円〜）も検討したい</button>
+          <button type="button" class="est-plan" data-goal="auto" aria-pressed="false">どう進めるべきか分からないので提案してほしい</button>
+        </div>
+
+        <p class="est-step-title"><span class="est-step-num">3</span>現場の様子や気になること（任意・雑でOK）</p>
+        <textarea class="est-memo" id="estMemo" placeholder="例：実家を相続したけど県外在住。庭木が隣にはみ出していて雑草も伸びている。直して貸すか売却するかも相談したい。"></textarea>
+        <input type="text" class="est-place" id="estPlace" placeholder="物件の所在地（例：渋川市〇〇／市区町村のみ可）" />
+
+        <div style="margin-top:20px;">
+          <button type="button" class="btn btn--accent" id="estGen"><span>おすすめの進め方と概算を見る</span></button>
+        </div>
+
+        <div class="est-result" id="estResult" aria-live="polite">
+          <div class="est-rec">
+            <span class="est-rec__eyebrow" id="estRecBadge">診断結果：おすすめの進め方</span>
+            <h3 class="est-rec__plan" id="estRecPlan"></h3>
+            <p class="est-rec__reason" id="estRecReason"></p>
+            <div class="est-switch" id="estSwitch">
+              <span>作業後のアフターフォロー定期管理を比較：</span>
+              <button type="button" class="est-switch-btn" data-follow="none">単発のみ（管理なし）</button>
+              <button type="button" class="est-switch-btn" data-follow="light">＋ライト（月3,300円）</button>
+              <button type="button" class="est-switch-btn" data-follow="standard">＋スタンダード（月5,500円）</button>
+            </div>
+          </div>
+
+          <table id="estTable"></table>
+          <div class="est-total-box">
+            <div class="est-total"><span id="estTotalLabel">今回の単発作業の目安合計</span><b id="estTotal"></b></div>
+            <div class="est-total-sub"><span>作業後のアフターフォロー（任意）</span><strong id="estMonthly"></strong></div>
+          </div>
+          <p class="est-note">※ 税込の概算目安です（広さ・量・状態により変動します）。修繕・原状回復・購入前チェックは現地確認のうえ無料でお見積りします。残置物（家具・家電等）の回収処分は専門業者のご案内となります。</p>
+          <div style="margin-top:16px;">
+            <button type="button" class="btn btn--accent" id="estToForm"><span>この内容で下のフォームから無料相談する</span></button>
+          </div>
+          <p class="est-form-done" id="estFormNote"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="contact-section frame" style="padding-top:56px;">
+      <h2 class="contact__heading">まずは無料でご相談ください</h2>
+      <form class="contact__grid" id="inquiry-form" novalidate>
+        <input type="hidden" name="_subject" value="【LABOR公式サイト】お問い合わせがありました" />
+        <div>
+          <p class="contact__lead">
+            「購入前に建物の状態を見てほしい」「退去後の補修だけ頼みたい」など、内容が固まっていない段階でも大丈夫です。現地確認・お見積りは無料です。しつこい営業はいたしません。
+          </p>
+          <div class="contact__submit">
+            <button type="submit" class="btn btn--black">
+              <span>この内容で問い合わせる</span>
+              <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="field-stack">
+          <input type="text" name="name" class="field-input" placeholder="お名前（必須）" required />
+          <input type="text" name="contact" class="field-input" placeholder="ご連絡先：メール または 電話番号（必須）" required />
+          <input type="text" name="company" class="field-input" placeholder="会社名・屋号（管理会社・法人の方のみ）" />
+          <input type="text" name="place" class="field-input" placeholder="物件の所在地（例：渋川市〇〇／市区町村のみ可）" />
+        </div>
+
+        <div class="field-stack">
+          <select name="topic" class="field-select" aria-label="ご相談の種類">
+            <option value="">ご相談の種類を選択（任意）</option>
+            <option value="中古住宅の購入・リフォーム相談">中古住宅の購入・リフォーム相談</option>
+            <option value="入居前修繕・原状回復（Manos）">入居前修繕・原状回復（Manos）</option>
+            <option value="空き家・実家の売却・賃貸相談">空き家・実家の売却・賃貸相談</option>
+            <option value="空き家管理（月額3,300円〜）">空き家管理（月額3,300円〜）</option>
+            <option value="DIY会・その他">DIY会・その他</option>
+          </select>
+          <textarea name="message" class="field-textarea" placeholder="気になっている箇所やご希望などをご記入ください。英語・スペイン語でもお送りいただけます。"></textarea>
+          <p style="font-size:13px;line-height:1.65;color:#555;margin:4px 0 0;">
+            ※ 遠方オーナー様向けの定期巡回（月額3,300円〜）は <a href="/akiya.html" style="text-decoration:underline;font-weight:700;color:#111;">空き家管理ページ</a> をご覧ください。
+          </p>
+        </div>
+      </form>
+      <p class="contact__note" id="form-status">
+        ※ フォームは24時間受付しています。内容を確認のうえ、順次ご返信いたします。
+      </p>
+    </section>
+  </main>
+
+  <footer id="company" class="site-footer">
+    <div class="frame">
+      <div class="footer__top">
+        <div class="footer__address-col">
+          <p class="footer__address" style="line-height:1.8;">
+            <strong>株式会社LABOR（ラボール）</strong><br />
+            代表取締役　小串 賢司<br />
+            〒377-0007 群馬県渋川市石原1647-4<br />
+            対応エリア：渋川市を中心とした群馬県内
+          </p>
+        </div>
+        <div>
+          <h3 class="footer__col-head">メニュー</h3>
+          <ul class="footer__links">
+            <li><a href="#" class="footer__link">トップ</a></li>
+            <li><a href="/fudosan.html" class="footer__link">不動産仲介（購入・売却・賃貸）</a></li>
+            <li><a href="/manos.html" class="footer__link">Manos（修繕・原状回復）</a></li>
+            <li><a href="/diy.html" class="footer__link">DIY会</a></li>
+            <li><a href="/akiya.html" class="footer__link">空き家管理</a></li>
+            <li><a href="#contact" class="footer__link">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer__col-head">SNS</h3>
+          <ul class="footer__links">
+            <li><a href="https://www.instagram.com/maru_jpec/" target="_blank" rel="noopener noreferrer" class="footer__link">Instagram（@maru_jpec）</a></li>
+            <li><a href="https://www.threads.com/@maru_jpec" target="_blank" rel="noopener noreferrer" class="footer__link">Threads（@maru_jpec）</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__wordmark-wrap" data-reveal>
+        <p class="footer__wordmark" aria-hidden="true">LABOR</p>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 株式会社LABOR（ラボール）</span>
+        <span>売買・賃貸の仲介はエリム株式会社（RE/MAX ELIM・群馬県知事(1)第7788号）所属エージェントとして対応</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var menuBtn = document.querySelector(".mobile-menu-btn");
+      var drawer = document.getElementById("mobile-drawer");
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener("click", function () {
+          var isOpen = drawer.classList.toggle("is-open");
+          menuBtn.setAttribute("aria-expanded", String(isOpen));
+        });
+        drawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            drawer.classList.remove("is-open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var revealTargets = document.querySelectorAll("[data-reveal]");
+
+      if (reducedMotion || !("IntersectionObserver" in window)) {
+        revealTargets.forEach(function (el) {
+          el.classList.add("is-visible");
+        });
+      } else {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.15 }
+        );
+        revealTargets.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+      if (!reducedMotion) {
+        var parallaxImages = document.querySelectorAll("[data-parallax]");
+        var ticking = false;
+        function updateParallax() {
+          ticking = false;
+          var vh = window.innerHeight || 800;
+          parallaxImages.forEach(function (img) {
+            var parent = img.parentElement;
+            if (!parent) return;
+            var rect = parent.getBoundingClientRect();
+            if (rect.bottom < 0 || rect.top > vh) return;
+            var progress = (vh - rect.top) / (vh + rect.height);
+            var offset = (progress - 0.5) * 48;
+            img.style.transform = "translate3d(0, " + offset.toFixed(1) + "px, 0)";
+          });
+        }
+        window.addEventListener(
+          "scroll",
+          function () {
+            if (!ticking) {
+              ticking = true;
+              window.requestAnimationFrame(updateParallax);
+            }
+          },
+          { passive: true }
+        );
+        updateParallax();
+      }
+
+      var CONTACT_ENDPOINT = "https://formspree.io/f/mrevpeqg";
+      var form = document.getElementById("inquiry-form");
+      var status = document.getElementById("form-status");
+      if (form && status) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var name = form.elements["name"].value.trim();
+          var contact = form.elements["contact"].value.trim();
+          if (!name || !contact) {
+            status.textContent = "お名前とご連絡先をご入力ください。";
+            return;
+          }
+          var btn = form.querySelector("button[type=submit]");
+          if (btn) btn.disabled = true;
+          status.textContent = "送信中…";
+          fetch(CONTACT_ENDPOINT, {
+            method: "POST",
+            body: new FormData(form),
+            headers: { "Accept": "application/json" }
+          }).then(function (r) {
+            if (r.ok) {
+              status.textContent = "お問い合わせありがとうございます。担当よりご連絡いたします。";
+              form.reset();
+            } else {
+              throw new Error("send failed");
+            }
+          }).catch(function () {
+            if (btn) btn.disabled = false;
+            status.textContent = "送信に失敗しました。お手数ですが、時間をおいて再度お試しください。";
+          });
+        });
+      }
+    })();
+  </script>
+
+  <script>
+  (function(){
+    var FOLLOWS = {
+      none: { label: "定期管理なし（単発のみ）", shortLabel: "単発のみ", price: 0 },
+      light: { label: "アフターフォロー：ライトプラン（月額3,300円）", shortLabel: "ライトプラン", price: 3300 },
+      standard: { label: "アフターフォロー：スタンダードプラン（月額5,500円）", shortLabel: "スタンダードプラン", price: 5500 }
+    };
+    var OPTS = {
+      kusa: { label: "庭の草刈り・除草", min: 5500, max: 16500, suffix: "/回" },
+      teikei: { label: "庭木の剪定・越境枝の手入れ", min: 11000, max: 33000, suffix: "" },
+      clean: { label: "室内の簡易清掃", min: 8800, max: 16500, suffix: "/回" },
+      hachi: { label: "ハチの巣駆除・予防散布", min: 11000, max: 22000, suffix: "" }
+    };
+    var SPECIALS = {
+      repair: { label: "修繕・原状回復", text: "現地確認のうえ無料お見積り" },
+      buycheck: { label: "中古住宅の購入前チェック・修繕費試算", text: "現地同行・無料ご相談" }
+    };
+    var OPT_RULES = [
+      { keys: ["隣", "はみ出", "越境", "剪定", "庭木", "枝"], opt: "teikei" },
+      { keys: ["ハチ", "蜂", "巣"], opt: "hachi" },
+      { keys: ["草", "雑草", "草刈"], opt: "kusa" },
+      { keys: ["清掃", "掃除", "クモ", "汚れ", "ホコリ", "ほこり"], opt: "clean" }
+    ];
+    var REPAIR_KEYS = ["修繕", "リフォーム", "原状回復", "クロス", "壁紙", "床", "雨漏", "水回り", "屋根", "塗装", "直して"];
+    var SELL_KEYS = ["売却", "売る", "売りたい", "賃貸", "貸す", "貸したい", "査定"];
+    var FOLLOW_KEYS = ["定期", "巡回", "見守", "換気", "通水", "県外", "遠方", "海外"];
+
+    var curGoal = "oneoff";
+    var curFollow = "none";
+    var recFollow = "none";
+    var recTitle = "";
+    var recReason = "";
+    var recTopic = "空き家・実家の売却・賃貸相談";
+    var lastCheckedOpts = {};
+    var lastSpecials = {};
+    var lastFromMemo = {};
+    var lastLines = [], lastOneOffText = "", lastFollowText = "", lastMemo = "";
+
+    var goalsEl = document.getElementById("estGoals");
+    if(!goalsEl) return;
+    goalsEl.addEventListener("click", function(e){
+      var b = e.target.closest(".est-plan"); if(!b) return;
+      curGoal = b.getAttribute("data-goal");
+      Array.prototype.forEach.call(goalsEl.children, function(c){
+        var isOn = c === b;
+        c.classList.toggle("on", isOn);
+        c.setAttribute("aria-pressed", String(isOn));
+      });
+    });
+
+    function yen(n){ return n.toLocaleString() + "円"; }
+    function formatRange(min, max, suffix){
+      var s = suffix || "";
+      return min === max ? yen(min) + s : yen(min) + "〜" + yen(max) + s;
+    }
+
+    function diagnoseFlow(goal, optKeys, specials, memo){
+      var hasSellKey = SELL_KEYS.some(function(k){ return memo.indexOf(k) >= 0; });
+      var hasFollowKey = FOLLOW_KEYS.some(function(k){ return memo.indexOf(k) >= 0; });
+      var hasOpts = optKeys.length > 0;
+      var optNames = optKeys.map(function(k){ return OPTS[k].label; }).join("・");
+
+      if(specials.buycheck){
+        return {
+          title: "購入前の現地同行 ＋ 修繕費の無料試算",
+          reason: "購入前に「直すといくらかかるか」を把握しておくのが一番安心です。物件の内見に同行し、必要な修繕費と総予算の目安をその場で整理します。",
+          follow: "none",
+          topic: "中古住宅の購入・リフォーム相談"
+        };
+      }
+
+      if(goal === "sell" || (goal === "auto" && hasSellKey)){
+        var leadS = hasOpts ? "まずは「" + optNames + "」の単発作業で印象を整えながら、" : (specials.repair ? "修繕の現地確認とあわせて、" : "まずは無料の現地調査で状態を確認しながら、");
+        return {
+          title: (hasOpts || specials.repair ? "単発作業・修繕 ＋ " : "") + "売却・賃貸のご相談",
+          reason: leadS + "「そのまま売る」「少し直して貸す」などの選択肢を一緒に整理するのがおすすめです。決まるまでの間だけ定期管理（月3,300円〜）を使うこともできます。",
+          follow: "none",
+          topic: "空き家・実家の売却・賃貸相談"
+        };
+      }
+
+      if(goal === "follow" || (goal === "auto" && hasFollowKey)){
+        var fPlan = (lastCheckedOpts.clean || memo.indexOf("換気") >= 0 || memo.indexOf("通水") >= 0 || memo.indexOf("遠方") >= 0 || memo.indexOf("県外") >= 0) ? "standard" : "light";
+        var fName = fPlan === "standard" ? "スタンダードプラン（月額5,500円）" : "ライトプラン（月額3,300円）";
+        return {
+          title: (hasOpts ? "単発作業 ＋ " : "") + "アフターフォロー定期管理（" + (fPlan === "standard" ? "スタンダード" : "ライト") + "）",
+          reason: (hasOpts ? "まずは「" + optNames + "」で今の状態をリセットし、" : "まずは無料の現地調査で状態を確認し、") + "そのあと荒れないようにアフターフォローとして「" + fName + "」で月1回見守るのが安心です。契約縛りはなく、不要になったらすぐ止められます。",
+          follow: fPlan,
+          topic: "空き家管理（月額3,300円〜）"
+        };
+      }
+
+      if(specials.repair){
+        return {
+          title: (hasOpts ? "単発作業 ＋ " : "") + "修繕・原状回復の無料現地見積り",
+          reason: "壁紙・床・水回りなどの修繕は、自社でも賃貸物件を運営する私たちが「必要な箇所だけ」無理のない費用感でお見積りします。" + (hasOpts ? "草刈りや清掃などの単発作業もまとめて対応できます。" : "まずは無料の現地確認からお気軽にご相談ください。"),
+          follow: "none",
+          topic: "入居前修繕・原状回復（Manos）"
+        };
+      }
+
+      if(hasOpts){
+        return {
+          title: "まずは単発作業からスタート（契約縛りなし）",
+          reason: "まずは気になっている「" + optNames + "」を1回限りでご依頼いただくのが一番スムーズです。作業のついでに建物の状態もお伝えしますので、将来の売却・賃貸や定期管理は必要になったタイミングでゆっくりご検討いただけます。",
+          follow: "none",
+          topic: "空き家・実家の売却・賃貸相談"
+        };
+      }
+
+      return {
+        title: "まずは無料の現地調査・ご相談から",
+        reason: "内容が固まっていなくても大丈夫です。現地を写真付きで確認し、「直していくらかかるか」「単発作業で済むか」「売却・賃貸が合うか」まで窓口ひとつでご提案します。",
+        follow: "none",
+        topic: "中古住宅の購入・リフォーム相談"
+      };
+    }
+
+    function renderEstimate(followKey, isManualSwitch){
+      curFollow = followKey;
+      var follow = FOLLOWS[followKey];
+      var badge = document.getElementById("estRecBadge");
+      if(badge){
+        badge.textContent = (!isManualSwitch) ? "診断結果：おすすめの進め方" : "アフターフォローを比較試算中";
+      }
+      document.getElementById("estRecPlan").textContent = recTitle;
+      document.getElementById("estRecReason").textContent = recReason;
+
+      Array.prototype.forEach.call(document.querySelectorAll("#estSwitch .est-switch-btn"), function(btn){
+        btn.classList.toggle("on", btn.getAttribute("data-follow") === followKey);
+      });
+
+      lastLines = [];
+      var oneOffMin = 0, oneOffMax = 0;
+      Object.keys(OPTS).forEach(function(k){
+        if(lastCheckedOpts[k]){
+          var opt = OPTS[k];
+          lastLines.push({ label: opt.label, text: formatRange(opt.min, opt.max, opt.suffix), memo: !!lastFromMemo[k] });
+          oneOffMin += opt.min;
+          oneOffMax += opt.max;
+        }
+      });
+      var hasSpecial = false;
+      Object.keys(SPECIALS).forEach(function(k){
+        if(lastSpecials[k]){
+          hasSpecial = true;
+          lastLines.push({ label: SPECIALS[k].label, text: SPECIALS[k].text, memo: !!lastFromMemo[k] });
+        }
+      });
+      if(lastLines.length === 0){
+        lastLines.push({ label: "現地調査・お見積り・ご相談", text: "無料（0円）", memo: false });
+      }
+      if(follow.price > 0){
+        lastLines.push({ label: follow.label + "（作業後・任意）", text: "月額 " + yen(follow.price), memo: false });
+      }
+
+      var html = "";
+      lastLines.forEach(function(l){
+        html += "<tr><td>" + l.label + (l.memo ? '<span class="est-tag">メモから追加</span>' : "") + '</td><td class="num">' + l.text + "</td></tr>";
+      });
+      document.getElementById("estTable").innerHTML = html;
+
+      if(oneOffMin > 0){
+        lastOneOffText = formatRange(oneOffMin, oneOffMax, "") + (hasSpecial ? " ＋ 別途無料見積り" : "");
+      } else {
+        lastOneOffText = "現地確認・お見積り無料（0円）";
+      }
+      lastFollowText = follow.price > 0 ? "月額 " + yen(follow.price) + "（" + follow.shortLabel + "）" : "なし（必要時のみ後から追加OK）";
+
+      document.getElementById("estTotalLabel").textContent = oneOffMin > 0 ? "今回の単発作業の目安合計" : "今回のご相談・現地確認";
+      document.getElementById("estTotal").textContent = lastOneOffText;
+      document.getElementById("estMonthly").textContent = lastFollowText;
+
+      var note = document.getElementById("estFormNote");
+      if(note) note.textContent = "";
+    }
+
+    document.getElementById("estGen").addEventListener("click", function(){
+      var memo = document.getElementById("estMemo").value.trim();
+      lastMemo = memo;
+      var checkedOpts = {}, specials = {}, fromMemo = {};
+      Array.prototype.forEach.call(document.querySelectorAll("#estOpts input[type=checkbox]"), function(c){
+        if(c.checked){
+          if(OPTS[c.value]) checkedOpts[c.value] = true;
+          if(SPECIALS[c.value]) specials[c.value] = true;
+        }
+      });
+      OPT_RULES.forEach(function(r){
+        var hit = r.keys.some(function(k){ return memo.indexOf(k) >= 0; });
+        if(hit && !checkedOpts[r.opt]){
+          checkedOpts[r.opt] = true;
+          fromMemo[r.opt] = true;
+        }
+      });
+      if(!specials.repair && REPAIR_KEYS.some(function(k){ return memo.indexOf(k) >= 0; })){
+        specials.repair = true;
+        fromMemo.repair = true;
+      }
+      lastCheckedOpts = checkedOpts;
+      lastSpecials = specials;
+      lastFromMemo = fromMemo;
+
+      var optKeys = Object.keys(OPTS).filter(function(k){ return checkedOpts[k]; });
+      var diag = diagnoseFlow(curGoal, optKeys, specials, memo);
+      recTitle = diag.title;
+      recReason = diag.reason;
+      recFollow = diag.follow;
+      recTopic = diag.topic;
+
+      renderEstimate(recFollow, false);
+
+      document.getElementById("estResult").style.display = "block";
+      document.getElementById("estResult").scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+
+    document.getElementById("estSwitch").addEventListener("click", function(e){
+      var btn = e.target.closest(".est-switch-btn");
+      if(!btn) return;
+      renderEstimate(btn.getAttribute("data-follow"), true);
+    });
+
+    document.getElementById("estToForm").addEventListener("click", function(){
+      var form = document.getElementById("inquiry-form");
+      if(!form) return;
+      var place = document.getElementById("estPlace").value.trim();
+      if(place && form.elements["place"]) form.elements["place"].value = place;
+      var topicSel = form.elements["topic"];
+      if(topicSel){
+        topicSel.value = curFollow !== "none" ? "空き家管理（月額3,300円〜）" : recTopic;
+      }
+      var lines = lastLines.map(function(l){ return "・" + l.label + "：" + l.text; });
+      var msg = "【かんたん診断・概算見積りから】\nおすすめの進め方：" + recTitle + "\n" + lines.join("\n") + "\n今回の目安：" + lastOneOffText + "\nアフターフォロー定期管理：" + lastFollowText;
+      if(lastMemo){ msg += "\n\n現場の様子：\n" + lastMemo; }
+      if(form.elements["message"]) form.elements["message"].value = msg;
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+      var note = document.getElementById("estFormNote");
+      if(note) note.textContent = "診断・見積り内容を下のお問い合わせフォームに入力しました。お名前とご連絡先を入れて送信してください。";
+      var st = document.getElementById("form-status");
+      if(st) st.textContent = "診断・概算見積りの内容を入力済みです。お名前とご連絡先をご入力のうえ、送信してください。";
+    });
+  })();
+  </script>
+</body>
+</html>

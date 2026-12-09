@@ -1,3 +1,7 @@
+> **本番公開ディレクトリ（Netlify自動デプロイ対象）**：`published-site/`（`netlify.toml` で指定済み）
+> - 写真を足したり文言を直すときは **`published-site/assets/` に画像を入れ、`published-site/` 配下の HTML を編集して `main` ブランチへ `git push`** するだけで、`https://labor-inc.co.jp/` に自動反映されます。
+> - 直下の `index.html` は2026年6月の旧版です。更新時は `published-site/` 配下のみ編集してください。
+
 # 株式会社LABOR（ラボール） LP
 
 群馬・渋川を拠点に、住まいと不動産の困りごとをワンストップで提供する内容のLP（1ファイル完結のHTML）。
