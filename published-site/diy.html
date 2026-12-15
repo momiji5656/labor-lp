@@ -1547,7 +1547,7 @@
           <input type="text" name="contact" class="field-input" placeholder="ご連絡先：電話・メール・SNSアカウント等（必須）" required />
           <input type="text" name="sns_account" class="field-input" placeholder="SNSのアカウント名（DMで連絡済みの方・任意）" />
           <select name="count" class="field-select" aria-label="参加希望人数">
-            <option value="">参加希望人数（任意）</option>
+            <option value="">参加希望人数（必須）</option>
             <option value="1名">1名</option>
             <option value="2名">2名</option>
             <option value="3名">3名</option>
@@ -1643,6 +1643,10 @@
           var contact = form.elements["contact"] ? form.elements["contact"].value.trim() : "";
           if (!name || !contact) {
             status.textContent = "お名前とご連絡先をご入力ください。";
+            return;
+          }
+          if (!form.elements["count"] || !form.elements["count"].value) {
+            status.textContent = "参加希望人数をお選びください。";
             return;
           }
           if (!form.querySelector("input[name=house]:checked") || !form.querySelector("input[name=photo]:checked")) {
