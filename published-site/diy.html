@@ -1554,12 +1554,19 @@
           </select>
         </div>
         <div class="field-stack">
-          <span class="field-block-label" style="margin-top:0;">興味のあるテーマ（複数選択可）</span>
-          <div class="check-group">
-            <label class="check-label"><input type="checkbox" name="interest" value="中古の家のリノベ・リフォーム" />中古住宅のリノベ</label>
-            <label class="check-label"><input type="checkbox" name="interest" value="床・壁・塗装などのDIY" />床・壁・塗装DIY</label>
-            <label class="check-label"><input type="checkbox" name="interest" value="電気配線・設備の見学" />電気配線・設備</label>
-            <label class="check-label"><input type="checkbox" name="interest" value="古家の購入・物件探し" />古家の購入相談</label>
+          <span class="field-block-label" style="margin-top:0;">いまの状況にいちばん近いもの（必須）</span>
+          <div class="check-group" style="flex-direction:column;gap:8px;">
+            <label class="check-label"><input type="radio" name="house" value="買う家を探している" />買う家を探している（中古・古家）</label>
+            <label class="check-label"><input type="radio" name="house" value="使っていない家・空き家がある" />相続などで、使っていない家・空き家がある</label>
+            <label class="check-label"><input type="radio" name="house" value="持っている家を直したい" />持っている家を直したい（自分で＋プロに頼む）</label>
+            <label class="check-label"><input type="radio" name="house" value="いつかは買いたい・直したい" />いつかは家を買いたい・直したい</label>
+            <label class="check-label"><input type="radio" name="house" value="今は特に予定なし" />今は特に予定なし（DIYに興味がある）</label>
+          </div>
+          <span class="field-block-label" style="margin-top:18px;">当日の写真のSNS・HP掲載（必須）</span>
+          <div class="check-group" style="flex-direction:column;gap:8px;">
+            <label class="check-label"><input type="radio" name="photo" value="顔が写ってもOK" />顔が写ってもOK</label>
+            <label class="check-label"><input type="radio" name="photo" value="手元・後ろ姿だけOK" />手元・後ろ姿だけOK</label>
+            <label class="check-label"><input type="radio" name="photo" value="載せないでほしい" />載せないでほしい</label>
           </div>
           <textarea name="message" class="field-textarea" style="margin-top:12px;" placeholder="やってみたい作業や質問などがあればご記入ください。"></textarea>
         </div>
@@ -1636,6 +1643,10 @@
           var contact = form.elements["contact"] ? form.elements["contact"].value.trim() : "";
           if (!name || !contact) {
             status.textContent = "お名前とご連絡先をご入力ください。";
+            return;
+          }
+          if (!form.querySelector("input[name=house]:checked") || !form.querySelector("input[name=photo]:checked")) {
+            status.textContent = "「いまの状況」と「写真の掲載」をお選びください。";
             return;
           }
           var btn = form.querySelector("button[type=submit]");
